@@ -361,10 +361,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 @media (min-width: 900px) { .gline-list { grid-auto-flow: row; grid-template-columns: repeat(5, 1fr); overflow: visible; gap: 16px; } }
 .gline {
   display: flex; flex-direction: column; height: 100%;
-  background: var(--panel-2); border: 1px solid var(--line); border-radius: var(--radius-lg);
+  background: #1A2029; border: 1px solid #3A4555; border-radius: var(--radius-lg);
   padding: 0 0 16px; overflow: hidden; color: var(--text); text-decoration: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,.35);
 }
-.gline:hover { border-color: var(--line-3); color: var(--text); }
+.gline:hover { border-color: var(--blue); color: var(--text); }
 .gline img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; margin-bottom: 14px; }
 .gline strong { padding: 0 16px; font: 700 30px/1 var(--font-display); letter-spacing: .04em; }
 .gline span { padding: 4px 16px 10px; color: var(--muted); font-size: 15px; flex: 1; }
