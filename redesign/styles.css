@@ -858,6 +858,19 @@ body.has-dock .quick-help { bottom: 92px; }
 .career-band.band-blue-light h2 { color: #E3F0FF; }
 .help-band.band-blue-deep { background: linear-gradient(135deg, #0F2A4A 0%, #0E0F11 70%); border-color: var(--line-2); }
 
+.numbered-list { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 20px; counter-reset: num; }
+.numbered-list li { display: flex; gap: 16px; counter-increment: num; }
+.numbered-list li::before { content: counter(num); flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: var(--blue); color: #fff; font-family: var(--font-display); font-size: 20px; display: flex; align-items: center; justify-content: center; }
+.numbered-list h3 { margin: 0 0 4px; }
+.numbered-list p { margin: 0; color: var(--muted); }
+@media (min-width: 700px) { .numbered-list { grid-template-columns: repeat(2, 1fr); } }
+
+.benefit-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 14px; }
+.benefit-list li { padding-left: 20px; position: relative; }
+.benefit-list li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: var(--amber); }
+.benefit-list strong { color: var(--text); }
+.benefit-list span { color: var(--muted); display: block; font-size: 15px; }
+
 .tiles { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 .tiles-compact { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .tile {
