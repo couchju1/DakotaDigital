@@ -911,6 +911,9 @@ body.has-dock .quick-help { bottom: 92px; }
 .photo-grid img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-lg); background: var(--panel-2); }
 .photo-grid figcaption { margin-top: 8px; color: var(--muted); font-size: 15px; }
 @media (min-width: 900px) { .photo-grid-3 { grid-template-columns: repeat(3, 1fr); } }
+.photo-grid-building { margin: 16px 0 0; }
+.photo-grid-building img { width: 100%; aspect-ratio: 780 / 245; object-fit: cover; border-radius: var(--radius-lg); background: var(--panel-2); }
+.photo-grid-building figcaption { margin-top: 8px; color: var(--muted); font-size: 15px; }
 
 .press-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
 .press { display: flex; flex-direction: column; background: var(--panel-2); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; }

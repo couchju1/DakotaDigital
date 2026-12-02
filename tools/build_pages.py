@@ -738,11 +738,11 @@ def careers():
         f'''    <div class="wrap page-hero page-hero-media">
       <div>
         <p class="eyebrow">Careers</p>
-        <h1>Build the dash at the next car show</h1>
+        <h1>Dakota Digital Careers</h1>
         <p class="lede">Join a hands-on, innovative team building high quality digital instrumentation for custom vehicles and motorcycles, in a steady, friendly, collaborative shop.</p>
         <div class="cta-row"><a class="btn btn-primary" href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">See open positions</a><a class="btn btn-ghost" href="about.html">About Dakota Digital</a></div>
       </div>
-      <img src="img/tour/fac_12385.webp" alt="Circuit board under an inspection magnifier" width="1000" height="667">
+      <img src="img/tour/art_4.webp" alt="Ross Ortman, president and founder, in his office" width="1000" height="666">
     </div>''',
         '''    <div class="wrap">
       <ul class="stats stats-wide">
@@ -752,8 +752,8 @@ def careers():
         <li><strong>Lifetime</strong><span>warranty on full gauge systems</span></li>
       </ul>
     </div>''',
-        section('What we do', '''      <p class="section-intro">Dakota Digital designs and builds aftermarket digital instrumentation for cars, trucks and motorcycles, built in Sioux Falls, South Dakota since 1986. Designing and manufacturing innovative products is our passion, and most of it happens in-house, from circuit boards to CNC-machined bezels. <a href="about.html">Take the shop tour</a>.</p>'''),
-        section('Why work here', '''      <div class="facts-grid facts-grid-4">
+        section('Our core focus', '''      <p class="section-intro">Dakota Digital designs and builds aftermarket digital instrumentation for cars, trucks and motorcycles, built in Sioux Falls, South Dakota since 1986. Designing and manufacturing innovative products is our passion, and most of it happens in-house, from circuit boards to CNC-machined bezels. Ross Ortman, president and founder, oversees every part of the business, from the production floor to the R&amp;D lab. <a href="about.html">Take the shop tour</a>.</p>'''),
+        section('Why work at Dakota Digital', '''      <div class="facts-grid facts-grid-4">
         <div><h3>Craftsmanship you can see</h3><p>If you take pride in craftsmanship, you'll see your work turn into striking dash clusters at car shows.</p></div>
         <div><h3>Products people love</h3><p>Lifetime warranties, good looks and real install support keep customers impressed.</p></div>
         <div><h3>Built in-house</h3><p>Circuit boards, CNC-machined bezels, UV-printed gauge faces and laser-cut lenses: most of manufacturing stays under our own roof for tight quality control.</p></div>
@@ -769,7 +769,7 @@ def careers():
         <li>Packaging</li>
       </ul>
       <p class="fine"><a href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">See the exact current openings at HireClick</a>, or <a href="https://www.facebook.com/reel/3572431182925338" target="_blank" rel="noopener">see our Packaging team in action</a> on Facebook.</p>'''),
-        section('Benefits', '''      <p class="section-intro">A solid total package, not just a paycheck.</p>
+        section('Total compensation package', '''      <p class="section-intro">A solid total package, not just a paycheck.</p>
       <ul class="hero-facts">
         <li>Health coverage</li>
         <li>Vision</li>
@@ -778,14 +778,8 @@ def careers():
         <li>401(k)</li>
       </ul>'''),
         section('Where we work', '''      <p class="section-intro">Headquartered in Sioux Falls, South Dakota, across dual 40,000 square foot facilities, covering engineering, electronics manufacturing, CNC machining and an R&amp;D lab with a four-post lift, in-ground dyno and climate chamber, all under one roof.</p>
+      <figure class="photo-grid-building"><img src="img/tour/art_3.webp" alt="Aerial view of the Dakota Digital headquarters in Sioux Falls" loading="lazy"><figcaption>Dual 40,000 square foot facilities in Sioux Falls.</figcaption></figure>
       <address class="fine">Dakota Digital, Inc.<br>4510 W. 61st St. N.<br>Sioux Falls, SD 57107<br><a href="https://www.google.com/maps/search/?api=1&query=4510+W.+61st+St.+N.,+Sioux+Falls,+SD+57107" target="_blank" rel="noopener">Get directions</a></address>'''),
-        f'''    <section class="wrap page-section" aria-labelledby="led-by">
-      <h2 id="led-by">Led by the people who build it</h2>
-      <div class="feature">
-        <img src="img/tour/art_4.webp" alt="Ross Ortman in his office" loading="lazy">
-        <p>Ross Ortman, president and founder, oversees every part of the business, from the production floor to the R&amp;D lab. <a href="about.html">More on our story</a>.</p>
-      </div>
-    </section>''',
         section('Inside the facility', '''      <div class="photo-grid photo-grid-3">
         <figure><img src="img/factory.webp" alt="Production floor from above" loading="lazy"></figure>
         <figure><img src="img/tour/fac_12383.webp" alt="Surface-mount electronics assembly line" loading="lazy"></figure>
