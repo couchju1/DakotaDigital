@@ -177,12 +177,12 @@ export async function mount({ canvas, stage, base, model }) {
   // photo (not UV-mapped to the model), so it is placed as a facing plane, not baked onto the mesh.
   const GAUGE_ASPECT = 728 / 441; // img/shop product photos
   const gaugeMat = new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, toneMapped: false, depthWrite: false, side: THREE.DoubleSide });
-  const gaugeW = 0.42;
+  const gaugeW = 0.36;
   const gaugePlane = new THREE.Mesh(new THREE.PlaneGeometry(gaugeW, gaugeW / GAUGE_ASPECT), gaugeMat);
   const toEye = eye.clone().sub(cluster).normalize();
   gaugePlane.position.copy(cluster).addScaledVector(toEye, 0.035);
+  gaugePlane.position.y += 0.025; // clear the wheel rim and dash crossbar a bit more
   gaugePlane.lookAt(eye);
-  gaugePlane.rotateY(Math.PI); // face the right way for the model's local axes; side is doubled below as a safety net
   gaugePlane.renderOrder = 1;
   car.add(gaugePlane);
   const gaugeLoader = new THREE.TextureLoader();
