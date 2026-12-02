@@ -187,6 +187,18 @@
       <a href="efi.html">EFI and add-ons</a>
     </nav>
 
+    <section class="wrap press-strip" aria-label="As seen in">
+      <p class="press-label">As seen in</p>
+      <ul class="press-logos">
+        <li><a href="media.html">Hot Rod Magazine</a></li>
+        <li><a href="media.html">Chevy Hardcore</a></li>
+        <li><a href="media.html">Hemmings Muscle Machines</a></li>
+        <li><a href="media.html">Street Trucks Magazine</a></li>
+        <li><a href="media.html">Classic Truck Performance</a></li>
+        <li><a href="media.html">Super Chevy Magazine</a></li>
+      </ul>
+    </section>
+
     <div class="store-fit"><div class="wrap">
       <div><strong>Start with your vehicle</strong><p>See which gauge systems fit your dash before you shop.</p></div>
       <a class="btn btn-primary" href="#finder">Open vehicle finder <span aria-hidden="true">→</span></a>
@@ -225,6 +237,53 @@
       </a>
       </div>
     </section>
+
+    <!-- Dash Finder -->
+    <div id="finder" class="wrap finder">
+      <section class="finder-pick" aria-labelledby="finder-title">
+        <p class="eyebrow">Shop by vehicle</p>
+        <h2 id="finder-title" class="finder-title">Which gauges fit your car?</h2>
+        <p class="lede">Pick your car and its years. You'll see every system we build for that dash and how each one looks with the key on.</p>
+
+        <h2 class="step" id="step-car"><span>1</span> Your car</h2>
+        <div class="chips" role="group" aria-labelledby="step-car" data-list="car"></div>
+
+        <h2 class="step" id="step-years"><span>2</span> Years</h2>
+        <div class="chips chips-years" role="group" aria-labelledby="step-years" data-list="years"></div>
+
+        <h2 class="step" id="step-look"><span>3</span> Pick a look <small data-out="fit"></small></h2>
+        <div class="looks" role="group" aria-labelledby="step-look" data-list="looks"></div>
+      </section>
+
+      <section class="preview" aria-label="Key on preview">
+        <div class="preview-head">
+          <p class="preview-kicker">Key on preview</p>
+          <p class="preview-title" data-out="title" aria-live="polite"></p>
+        </div>
+
+        <div class="gauge" data-out="gauge"></div>
+
+        <div class="speed">
+          <label for="spd">Drag to take it for a spin</label>
+          <input id="spd" type="range" min="0" max="120" step="1" value="65">
+        </div>
+
+        <div class="lights" data-out="lights" role="group" aria-label="Lighting color">
+          <span>Lighting color</span>
+          <div class="swatches" data-list="lights"></div>
+        </div>
+
+        <div class="preview-info">
+          <h2><span data-out="name"></span> <small data-out="tag"></small></h2>
+          <p data-out="body"></p>
+          <div class="preview-ctas">
+            <a class="btn btn-primary" data-out="shop" href="#">See systems</a>
+            <a class="btn btn-ghost" data-out="dash" href="dash-builder.html" hidden>See it in your dash</a>
+            <a class="link" href="contact.html">Ask us what fits</a>
+          </div>
+        </div>
+      </section>
+    </div>
 
     <section class="wrap glines" aria-labelledby="glines-title">
       <div class="section-head">
@@ -293,53 +352,6 @@
       </ul>
       </div>
     </section>
-
-    <!-- Dash Finder -->
-    <div id="finder" class="wrap finder">
-      <section class="finder-pick" aria-labelledby="finder-title">
-        <p class="eyebrow">Shop by vehicle</p>
-        <h2 id="finder-title" class="finder-title">Which gauges fit your car?</h2>
-        <p class="lede">Pick your car and its years. You'll see every system we build for that dash and how each one looks with the key on.</p>
-
-        <h2 class="step" id="step-car"><span>1</span> Your car</h2>
-        <div class="chips" role="group" aria-labelledby="step-car" data-list="car"></div>
-
-        <h2 class="step" id="step-years"><span>2</span> Years</h2>
-        <div class="chips chips-years" role="group" aria-labelledby="step-years" data-list="years"></div>
-
-        <h2 class="step" id="step-look"><span>3</span> Pick a look <small data-out="fit"></small></h2>
-        <div class="looks" role="group" aria-labelledby="step-look" data-list="looks"></div>
-      </section>
-
-      <section class="preview" aria-label="Key on preview">
-        <div class="preview-head">
-          <p class="preview-kicker">Key on preview</p>
-          <p class="preview-title" data-out="title" aria-live="polite"></p>
-        </div>
-
-        <div class="gauge" data-out="gauge"></div>
-
-        <div class="speed">
-          <label for="spd">Drag to take it for a spin</label>
-          <input id="spd" type="range" min="0" max="120" step="1" value="65">
-        </div>
-
-        <div class="lights" data-out="lights" role="group" aria-label="Lighting color">
-          <span>Lighting color</span>
-          <div class="swatches" data-list="lights"></div>
-        </div>
-
-        <div class="preview-info">
-          <h2><span data-out="name"></span> <small data-out="tag"></small></h2>
-          <p data-out="body"></p>
-          <div class="preview-ctas">
-            <a class="btn btn-primary" data-out="shop" href="#">See systems</a>
-            <a class="btn btn-ghost" data-out="dash" href="dash-builder.html" hidden>See it in your dash</a>
-            <a class="link" href="contact.html">Ask us what fits</a>
-          </div>
-        </div>
-      </section>
-    </div>
 
 
     <!-- 40th anniversary band with mailing-list signup -->

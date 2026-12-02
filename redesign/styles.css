@@ -308,6 +308,19 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 .hero-quicklinks a:hover { border-color: var(--blue); color: var(--text); }
 
+/* ---------- As seen in (press strip) ---------- */
+.press-strip {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px;
+  padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.press-label { margin: 0; color: var(--muted-2); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.press-logos { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 0; list-style: none; }
+.press-logos a {
+  color: var(--muted); text-decoration: none; font: 700 14px/1 var(--font-display);
+  letter-spacing: .02em; text-transform: uppercase; white-space: nowrap;
+}
+.press-logos a:hover { color: var(--text); }
+
 /* ---------- Why Dakota Digital (brand story) ---------- */
 .why-dd { padding-top: 48px; padding-bottom: 8px; max-width: 980px; }
 .why-dd h2 { margin: 0 0 16px; font-size: clamp(28px, 4vw, 40px); }
