@@ -62,11 +62,8 @@ A working mock-up of dakotadigital.com (Dakota Digital makes gauge clusters for 
 - 185 rewrites are marked `short:` because the live page has too little to say. `REVIEW.md` has 115 `FLAG` lines and `REVIEW-FIXES.md` has its own flagged list, waiting for a human look.
 - Lighthouse mobile was about 85 before the December homepage redesign and hasn't been re-measured: Google Fonts CSS and `styles.css` block rendering on every page.
 - Catalog content is a snapshot from October 2026. Re-crawl and run `verify_catalog.py --refetch N` before showing it if the live site may have changed.
-- The homepage has three `h1` elements, one per hero slide. The shared rules call for one.
-- `redesign/video/intro.mp4` is left over from the removed intro video. Nothing links to it.
-- `redesign/README.md` is behind: it omits `shop-by-vehicle.html` and still puts the Dash Finder on the homepage.
-- The sign in the Careers photo reads 4720, but the site lists the address as 4510 W. 61st St. N. Needs confirming.
-- Awards: the 2025 Goodguys card shows a representative truck RTX photo, not the exact 1995-98 product. The AEM EV Bridge card has no photo.
+- The sign in the Careers photo reads 4720. The site uses 4510 W. 61st St. N., which is what dakotadigital.com publishes on its home and contact pages (checked 2026-12-02). Which building 4720 is hasn't been confirmed.
+- Awards: the AEM EV Bridge card has no photo because the catalog has none.
 
 ## Status
 Last updated 2026-12-02.
@@ -89,11 +86,10 @@ Next:
 - Human review of the flagged facts in `data/descriptions/REVIEW.md` and `REVIEW-FIXES.md`.
 - Check finder fitment against the live site.
 - Decide on analytics, emailing quote requests to shops, and real dealer data.
-- Clean up the leftovers under Known issues (extra `h1`s, `intro.mp4`, README).
 - Site-wide render-blocking CSS and fonts.
 
 Waiting on me:
 - Client feedback on the prototype and approval to show or publish it.
 - Real dealer list and fitment confirmation from Dakota Digital.
-- Which street number is right for Careers: 4720 or 4510.
+- What building 4720 (the sign in the Careers photo) is, and an AEM EV Bridge photo for the Awards card.
 - Go-ahead for launch (flip `indexable`).
