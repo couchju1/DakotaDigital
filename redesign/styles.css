@@ -308,7 +308,25 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 .hero-quicklinks a:hover { border-color: var(--blue); color: var(--text); }
 
-/* ---------- Category tiles ---------- */
+/* ---------- Why Dakota Digital (brand story) ---------- */
+.why-dd { padding-top: 48px; padding-bottom: 8px; max-width: 980px; }
+.why-dd h2 { margin: 0 0 16px; font-size: clamp(28px, 4vw, 40px); }
+.why-dd p { color: var(--text-2); font-size: 18px; line-height: 1.6; margin: 0 0 20px; }
+.why-dd a { color: var(--link); }
+.why-dd a:hover { color: var(--link-hover); }
+
+/* ---------- FAQ buying guides ---------- */
+.faq-guides { padding-top: 40px; padding-bottom: 48px; }
+.faq-guides h2 { margin: 0 0 20px; }
+.faq-guide-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-bottom: 20px; }
+@media (min-width: 700px) { .faq-guide-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .faq-guide-grid { grid-template-columns: repeat(4, 1fr); } }
+.faq-guide-grid h3 { margin: 0 0 10px; font-size: 18px; color: var(--text-2); text-transform: uppercase; letter-spacing: .04em; }
+.faq-guide-grid ul { list-style: none; margin: 0; padding: 0; }
+.faq-guide-grid li { margin-bottom: 4px; }
+.faq-guide-grid a { color: var(--text); text-decoration: none; font-size: 15px; }
+.faq-guide-grid a:hover { color: var(--link-hover); text-decoration: underline; }
+
 .cats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding-top: 32px; padding-bottom: 16px; }
 @media (min-width: 900px) { .cats { grid-template-columns: repeat(4, 1fr); gap: 20px; padding-top: 48px; } }
 .cat {
@@ -317,15 +335,17 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 .cat img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform .4s ease; }
 .cat:hover img { transform: scale(1.05); }
-.cat::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(180deg, transparent, rgba(0,0,0,.85)); }
+.cat::after { content: ""; position: absolute; inset: 28% 0 0; background: linear-gradient(180deg, transparent, rgba(0,0,0,.9)); }
+.cat-copy { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 16px; display: flex; flex-direction: column; gap: 6px; }
 .cat-label {
-  position: absolute; left: 50%; bottom: 16px; z-index: 1; transform: translateX(-50%);
-  padding: 9px 16px; border-radius: var(--radius); white-space: nowrap;
+  align-self: flex-start;
+  padding: 7px 14px; border-radius: var(--radius); white-space: nowrap;
   background: var(--amber); color: var(--bg);
-  font: 700 17px/1 var(--font-display); letter-spacing: .08em; text-transform: uppercase;
+  font: 700 15px/1 var(--font-display); letter-spacing: .06em; text-transform: uppercase;
 }
 .cat:hover .cat-label { background: #FFC24D; }
-@media (max-width: 420px) { .cat-label { font-size: 15px; padding: 8px 10px; } }
+.cat-desc { color: var(--text-2); font-size: 13px; line-height: 1.35; max-width: 32ch; }
+@media (max-width: 420px) { .cat-label { font-size: 13px; padding: 6px 10px; } .cat-desc { display: none; } }
 @media (prefers-reduced-motion: reduce) { .cat img { transition: none; } .cat:hover img { transform: none; } }
 
 /* ---------- Gauge lines and featured systems ---------- */
