@@ -972,6 +972,15 @@ body.has-dock .quick-help { bottom: 92px; }
 .press blockquote { margin: 0 0 12px; padding-left: 12px; border-left: 2px solid var(--line-3); color: var(--muted); font-size: 16px; flex: 1; }
 .press-part { margin: 0; color: var(--muted-2); font-size: 14px; }
 
+.awards-grid { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.award-card { background: var(--panel-2); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column; }
+.award-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #000; padding: 10px; box-sizing: border-box; }
+.award-card.no-img { justify-content: center; min-height: 160px; }
+.award-card > div { padding: 14px 16px 16px; }
+.award-year { margin: 0 0 4px; color: var(--amber); font: 600 13px/1.2 var(--font-display); letter-spacing: .08em; text-transform: uppercase; }
+.award-card h3 { font: 600 17px/1.3 var(--font-body); text-transform: none; letter-spacing: 0; margin: 0 0 4px; }
+.award-card > div > p:last-child { margin: 0; color: var(--muted); font-size: 15px; }
+
 .build-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .build-sm .build-body { padding: 14px 16px 16px; }
 .build-sm h3 { font: 600 18px/1.3 var(--font-body); text-transform: none; letter-spacing: 0; margin: 0; }
