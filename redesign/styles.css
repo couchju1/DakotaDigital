@@ -844,7 +844,8 @@ body.has-dock .quick-help { bottom: 92px; }
 @media (min-width: 900px) { .page-hero-media { grid-template-columns: 1.1fr 1fr; gap: 48px; } }
 
 .page-section { padding-top: 40px; padding-bottom: 8px; scroll-margin-top: 130px; }
-.page-section > h2 { font-size: clamp(26px, 3vw, 34px); margin-bottom: 16px; }
+.page-section > h2 { font-size: clamp(26px, 3vw, 34px); margin-bottom: 16px; scroll-margin-top: 176px; }
+@media (min-width: 1000px) { .page-section > h2 { scroll-margin-top: 210px; } }
 .section-intro { color: var(--muted); max-width: 44em; margin-bottom: 20px; }
 .fine { color: var(--muted-2); font-size: 15px; margin-top: 14px; }
 
