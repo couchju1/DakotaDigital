@@ -58,6 +58,21 @@ def localize_links(s):
 
 PHONE = '(800) 852-3228'
 
+# Social accounts: shared by the compact header strip and the footer link list.
+SOCIAL = [
+    ('https://www.facebook.com/DakotaDigitalGauges/', 'Facebook',
+     '<path d="M15 8.5h2V5.5h-2c-2 0-3.5 1.3-3.5 3.5v2H9.5V14H11.5v7H14V14h2.2l.4-3H14V9c0-.8.3-1.5 1-1.5Z"/>'),
+    ('https://instagram.com/dakota_digital', 'Instagram',
+     '<rect x="4.5" y="4.5" width="15" height="15" rx="4"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.4" cy="7.6" r="1" fill="currentColor" stroke="none"/>'),
+    ('https://www.youtube.com/user/DakotaDigitalTV', 'YouTube',
+     '<rect x="3.5" y="6.5" width="17" height="11" rx="3"/><path d="M10.5 9.8v4.4l4-2.2Z" fill="currentColor" stroke="none"/>'),
+    ('https://x.com/dakotadigital', 'X',
+     '<path d="m6 6 12 12M18 6 6 18"/>'),
+]
+
+# Payment methods accepted (confirmed in faq.html). Text badges, not brand logos, so nothing is invented or trademarked.
+PAYMENTS = ['Visa', 'Mastercard', 'Amex', 'Discover']
+
 # Search index entries collected while pages are built: kind, title, sub, url, extra keywords.
 SEARCH = []
 
@@ -93,7 +108,16 @@ def header(active=''):
     items = '\n'.join(
         f'        <li><a href="{href}"{" aria-current=\"page\"" if key == active else ""}>{label}</a></li>'
         for href, label, key in NAV)
+    social = '\n'.join(
+        f'        <li><a href="{href}" aria-label="{label} (opens in a new tab)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true">{svg}</svg></a></li>'
+        for href, label, svg in SOCIAL)
     return f'''  <header class="site-header">
+    <div class="wrap header-top">
+      <ul class="social-compact" aria-label="Dakota Digital on social media">
+{social}
+      </ul>
+      <a class="header-tel" href="{TEL}">{PHONE}</a>
+    </div>
     <div class="wrap header-row">
       <a class="logo" href="index.html" aria-label="Dakota Digital home">
         <img src="img/logo.png" alt="Dakota Digital" width="382" height="85">
@@ -142,6 +166,8 @@ def footer():
 {chr(10).join(f'          <li><a href="{h}">{l}</a></li>' for h, l in links)}
         </ul>
       </nav>''' for title, links in FOOTER)
+    social = '\n'.join(f'        <li><a href="{href}" target="_blank" rel="noopener">{label}</a></li>' for href, label, _ in SOCIAL)
+    payments = ''.join(f'<li>{p}</li>' for p in PAYMENTS)
     return f'''  <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
@@ -157,11 +183,9 @@ def footer():
     </div>
     <div class="wrap footer-bottom">
       <p>© Dakota Digital, Inc.</p>
+      <ul class="payments" aria-label="Accepted payment methods">{payments}</ul>
       <ul class="social" aria-label="Social media">
-        <li><a href="https://www.facebook.com/DakotaDigitalGauges/">Facebook</a></li>
-        <li><a href="https://instagram.com/dakota_digital">Instagram</a></li>
-        <li><a href="https://www.youtube.com/user/DakotaDigitalTV">YouTube</a></li>
-        <li><a href="https://x.com/dakotadigital">X</a></li>
+{social}
       </ul>
     </div>
   </footer>'''
