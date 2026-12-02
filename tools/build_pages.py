@@ -92,6 +92,7 @@ NAV = [
     ('support.html', 'Manuals and support', 'support'),
     ('dealers.html', 'Find a dealer', 'dealers'),
     ('careers.html', 'Careers', 'careers'),
+    ('about.html', 'About Us', 'about'),
 ]
 
 FOOTER = [
@@ -745,7 +746,7 @@ def about():
     ])
     return page('about', 'About Dakota Digital and Shop Tour | Sioux Falls, SD',
                 'Dakota Digital has designed and built aftermarket instrumentation in Sioux Falls, South Dakota since 1986. Take a photo tour of the shop.',
-                '', body, f'{LIVE}index.cfm?ptype=article&article_id=7')
+                'about', body, f'{LIVE}index.cfm?ptype=article&article_id=7')
 
 
 def careers():
@@ -774,7 +775,7 @@ def careers():
         <p class="eyebrow">Unmatched cutting-edge gauges</p>
         <h2>Our core focus</h2>
         <p class="section-intro">Dakota Digital started in founder Ross Ortman's house in 1986 and has grown into a 165-person operation and the industry's leading manufacturer of aftermarket digital gauges for hot rods, muscle cars, street rods and trucks, plus a full line for Harley-Davidson motorcycles. Most of manufacturing is handled in-house, from circuit boards to CNC-machined bezels, at its Sioux Falls headquarters. <a href="https://siouxfallsdevelopment.com/from-founders-home-to-big-expansion-business-focused-on-supporting-auto-hobbyists-sees-surge-in-sales/" target="_blank" rel="noopener">Source</a>.</p>
-        <div class="cta-row"><a class="btn btn-ghost" href="about.html">About Dakota Digital</a></div>
+        <div class="cta-row"><a class="btn btn-primary" href="about.html">About Dakota Digital</a></div>
       </div>
       <img src="img/gauge-lineup.webp" alt="Four digital gauge cluster color themes" loading="lazy">
     </div>''',
