@@ -721,10 +721,6 @@ def about():
         <li><strong>Lifetime</strong><span>warranty on full gauge systems</span></li>
       </ul>
     </div>''',
-        section('A look inside', f'''      <p class="section-intro">The most important part of our business isn't pictured: our customers. Stop and see us if you're ever in the neighborhood, or visit our booth at an event.</p>
-      <div class="photo-grid">
-{figs}
-      </div>''', sid='tour'),
         section('Awards', '''      <p class="section-intro">A sample of the industry recognition our products have earned at SEMA, Goodguys and other major shows. Click any award to view its source.</p>
       <ul class="awards-grid">
         <li class="award-card"><a href="https://www.dakotadigital.com/index.cfm/page/ptype=results/category_id=644/mode=cat/cat644.htm" target="_blank" rel="noopener"><img src="img/cmp/vhx.webp" alt="VHX series digital gauge cluster" loading="lazy"><div><p class="award-year">2011 &middot; SEMA Show</p><h3>Best New Street Rod/Custom Product</h3><p>VHX Series</p></div></a></li>
@@ -740,6 +736,10 @@ def about():
         <li class="award-card"><a href="https://www.good-guys.com/pdf/awards/2025/ggn-mobile-25.pdf" target="_blank" rel="noopener"><img src="img/shop/prd-1418-a0e1dd.webp" alt="RTX instruments in a 1995-98 Chevy/GMC truck dash" loading="lazy"><div><p class="award-year">2025 &middot; Goodguys Nationals, Columbus</p><h3>Best New Product, Interior Components</h3><p>RTX Instruments, 1995-98 Chevy/GMC Trucks</p></div></a></li>
       </ul>
       <p class="fine">Compiled from SEMA, Goodguys and trade press coverage (sema.org, good-guys.com, Street Muscle, Chevy Hardcore), plus <a href="https://www.facebook.com/photo/?fbid=995120039086644&set=a.616016903663628" target="_blank" rel="noopener">Dakota Digital's own Facebook post</a> on the 2024 SEMA wins. Each card above links to its specific source.</p>'''),
+        section('A look inside', f'''      <p class="section-intro">The most important part of our business isn't pictured: our customers. Stop and see us if you're ever in the neighborhood, or visit our booth at an event.</p>
+      <div class="photo-grid">
+{figs}
+      </div>''', sid='tour'),
         section('Keep exploring', tiles([('builds.html', 'Feature builds', 'Cars running our gauges'),
                                          ('media.html', 'Media coverage', 'What the magazines say'),
                                          ('careers.html', 'Careers', 'Join the team')])),
