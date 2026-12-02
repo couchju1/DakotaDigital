@@ -68,6 +68,8 @@ A working mock-up of dakotadigital.com (Dakota Digital makes gauge clusters for 
 ## Status
 Last updated 2026-11-20.
 
+On the storefront redesign branch (not deployed): the homepage opens directly on a shoppable GRFX feature, with a vehicle-finder shortcut, a brighter category section and filters for the existing featured systems. Existing search, My Garage and checkout links are unchanged.
+
 Done (all on `main` and live on the preview):
 - Full site shell, generated content pages, hand-built homepage, RTX product page and dealers page.
 - Full catalog in `shop/`, verified against the live site with 0 failures.
