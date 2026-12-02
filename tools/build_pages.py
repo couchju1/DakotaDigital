@@ -753,7 +753,7 @@ def careers():
         return f'    <div class="career-band {cls}">\n{inner}\n    </div>'
     body = '\n'.join([
         band('band-blue-deep', f'''      <div class="wrap page-hero page-hero-media hero-media-rev hero-media-fill">
-        <img src="img/tour/building-sign.webp" alt="Dakota Digital headquarters entrance sign and building" width="1000" height="481">
+        <img src="img/tour/hdx-demo-board.webp" alt="Dakota Digital team member with an HDX direct-fit demo board" width="1000" height="750">
         <div>
           <p class="eyebrow">Careers</p>
           <h1>Dakota Digital Careers</h1>
@@ -814,10 +814,10 @@ def careers():
           <li><strong>401(k)</strong><span>A retirement savings plan.</span></li>
         </ul>
       </div>
-      <img src="img/tour/hdx-demo-board.webp" alt="Dakota Digital team member with an HDX direct-fit demo board" loading="lazy">
+      <img src="img/tour/team-cornhole.webp" alt="Dakota Digital team members at a company event" loading="lazy">
     </div>'''),
         band('band-blue-light', section('Where we work', '''      <p class="section-intro">Headquartered in Sioux Falls, South Dakota, across dual 40,000 square foot facilities, covering engineering, electronics manufacturing, CNC machining and an R&amp;D lab with a four-post lift, in-ground dyno and climate chamber, all under one roof.</p>
-      <figure class="photo-grid-office"><img src="img/tour/art_4.webp" alt="Inside the Dakota Digital office" loading="lazy"><figcaption>Offices inside the Sioux Falls headquarters.</figcaption></figure>
+      <figure class="photo-grid-building"><img src="img/tour/building-sign.webp" alt="Dakota Digital headquarters entrance sign and building" loading="lazy"><figcaption>Our Sioux Falls headquarters.</figcaption></figure>
       <address class="fine">Dakota Digital, Inc.<br>4510 W. 61st St. N.<br>Sioux Falls, SD 57107<br><a href="https://www.google.com/maps/search/?api=1&query=4510+W.+61st+St.+N.,+Sioux+Falls,+SD+57107" target="_blank" rel="noopener">Get directions</a></address>''')),
         section('Inside the facility', '''      <div class="photo-grid photo-grid-3">
         <figure><img src="img/factory.webp" alt="Production floor from above" loading="lazy"></figure>
