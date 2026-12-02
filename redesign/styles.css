@@ -4,6 +4,8 @@
   --panel: #16181C;
   --panel-2: #121418;
   --selected: #1B2533;
+  --slate: #1A2029;         /* dark buttons and gauge line cards */
+  --slate-line: #3A4555;
   --line: #23262C;
   --line-2: #2C3036;
   --line-3: #3A3E45;
@@ -76,7 +78,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 .btn-primary { background: var(--blue); color: var(--bg); }
 .btn-primary:hover { background: #62B0FF; color: var(--bg); }
-.btn-ghost { border-color: var(--line-3); color: var(--text); background: transparent; }
+.btn-ghost { border-color: var(--slate-line); color: var(--text); background: var(--slate); }
 .btn-ghost:hover { border-color: var(--text); color: var(--text); }
 .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
 .link { display: inline-block; padding: 8px 0; font-weight: 600; }
@@ -188,8 +190,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
 .chip {
   min-height: 44px; padding: 8px 16px;
-  border-radius: var(--radius); border: 1px solid var(--line-3);
-  background: transparent; color: var(--text);
+  border-radius: var(--radius); border: 1px solid var(--slate-line);
+  background: var(--slate); color: var(--text);
   font: 600 16px/1.2 var(--font-body); cursor: pointer;
 }
 .chip:hover { border-color: var(--muted-2); }
@@ -200,10 +202,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .look {
   min-height: 64px; padding: 10px 14px;
   display: flex; flex-direction: column; gap: 2px; text-align: left;
-  border-radius: var(--radius); border: 2px solid var(--line-2);
-  background: var(--panel-2); color: var(--text); cursor: pointer;
+  border-radius: var(--radius); border: 2px solid var(--slate-line);
+  background: var(--slate); color: var(--text); cursor: pointer;
 }
-.look:hover { border-color: var(--line-3); }
+.look:hover { border-color: var(--muted-2); }
 .look[aria-pressed="true"] { border-color: var(--blue); background: var(--selected); }
 .look strong { font: 700 24px/1 var(--font-display); letter-spacing: .04em; }
 .look span { font-size: 14px; color: var(--muted); }
@@ -291,7 +293,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .hero-controls { display: flex; align-items: center; justify-content: center; gap: 18px; padding-bottom: 20px; }
 .hero-arrow {
   width: 40px; height: 40px; flex: none; display: flex; align-items: center; justify-content: center;
-  border: 1px solid var(--line-2); border-radius: 50%; background: var(--panel); color: var(--text); cursor: pointer;
+  border: 1px solid var(--slate-line); border-radius: 50%; background: var(--slate); color: var(--text); cursor: pointer;
 }
 .hero-arrow:hover { background: var(--line-2); }
 .hero-arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -303,7 +305,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 /* ---------- Hero quick category pills ---------- */
 .hero-quicklinks { display: flex; flex-wrap: wrap; gap: 10px; padding: 18px 0; }
 .hero-quicklinks a {
-  padding: 9px 18px; border: 1px solid var(--line-2); border-radius: 999px;
+  padding: 9px 18px; border: 1px solid var(--slate-line); border-radius: 999px; background: var(--slate);
   color: var(--text-2); text-decoration: none; font-size: 14px; font-weight: 600; white-space: nowrap;
 }
 .hero-quicklinks a:hover { border-color: var(--blue); color: var(--text); }
@@ -374,7 +376,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 @media (min-width: 900px) { .gline-list { grid-auto-flow: row; grid-template-columns: repeat(5, 1fr); overflow: visible; gap: 16px; } }
 .gline {
   display: flex; flex-direction: column; height: 100%;
-  background: #1A2029; border: 1px solid #3A4555; border-radius: var(--radius-lg);
+  background: var(--slate); border: 1px solid var(--slate-line); border-radius: var(--radius-lg);
   padding: 0 0 16px; overflow: hidden; color: var(--text); text-decoration: none;
   box-shadow: 0 4px 16px rgba(0,0,0,.35);
 }
@@ -576,7 +578,7 @@ body.has-dock .quick-help { bottom: 92px; }
 .seg input { position: absolute; opacity: 0; pointer-events: none; }
 .seg span {
   display: flex; flex-direction: column; justify-content: center; min-height: 48px; padding: 6px 12px;
-  border: 1px solid var(--line-3); border-radius: var(--radius); text-align: center; font-weight: 600; line-height: 1.2;
+  border: 1px solid var(--slate-line); border-radius: var(--radius); background: var(--slate); text-align: center; font-weight: 600; line-height: 1.2;
 }
 .seg span small { font-weight: 400; font-size: 13px; color: var(--muted-2); }
 .seg input:checked + span { background: var(--text); border-color: var(--text); color: var(--bg); }
@@ -644,8 +646,8 @@ body.has-dock .quick-help { bottom: 92px; }
 .shop-actions { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
 .add-btn {
   min-height: 44px; padding: 0 16px;
-  background: transparent; color: var(--text);
-  border: 1px solid var(--line-3); border-radius: var(--radius);
+  background: var(--slate); color: var(--text);
+  border: 1px solid var(--slate-line); border-radius: var(--radius);
   font: 600 16px/1 var(--font-body); cursor: pointer;
 }
 .add-btn:hover { border-color: var(--muted-2); }
@@ -696,8 +698,8 @@ body.has-dock .quick-help { bottom: 92px; }
 .garage-btn {
   display: inline-flex; align-items: center; gap: 8px;
   height: 40px; max-width: 46vw; padding: 0 14px 0 10px;
-  border: 1px dashed var(--line-3); border-radius: 999px;
-  background: transparent; color: var(--text);
+  border: 1px dashed var(--slate-line); border-radius: 999px;
+  background: var(--slate); color: var(--text);
   font: 600 15px/1 var(--font-body); cursor: pointer; white-space: nowrap;
 }
 .garage-btn:hover { border-color: var(--muted-2); }
@@ -1211,7 +1213,7 @@ body.has-dock .site-footer { padding-bottom: 84px; }
 .theme-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px; }
 .theme-chip {
   min-height: 44px; padding: 8px 16px; border-radius: 999px;
-  border: 1px solid var(--line-3); background: transparent; color: var(--text);
+  border: 1px solid var(--slate-line); background: var(--slate); color: var(--text);
   font: 600 15px/1.2 var(--font-body); cursor: pointer;
 }
 .theme-chip:hover { border-color: var(--muted-2); }
@@ -1224,7 +1226,7 @@ body.has-dock .site-footer { padding-bottom: 84px; }
 .psec-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
 .psec-nav a {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; white-space: nowrap;
-  border: 1px solid var(--line-3); border-radius: 999px; color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px;
+  border: 1px solid var(--slate-line); border-radius: 999px; background: var(--slate); color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px;
 }
 .psec-nav a:hover { border-color: var(--blue); color: var(--text); }
 .psec { padding: 22px; background: var(--panel-2); border: 1px solid var(--line); border-radius: var(--radius-lg); scroll-margin-top: 190px; }
@@ -1293,7 +1295,7 @@ body.has-dock .site-footer { padding-bottom: 84px; }
 .series-filters:not([hidden]) { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 16px; }
 .series-filters button { min-height: 44px; padding: 8px 14px; border: 1px solid #b8c5d4; border-radius: var(--radius); background: white; color: #142334; font: 600 14px var(--font-body); cursor: pointer; }
 .series-filters button:hover { border-color: #165eaa; }
-.series-filters button[aria-pressed="true"] { background: #132031; color: white; border-color: #132031; }
+.series-filters button[aria-pressed="true"] { background: var(--slate); color: white; border-color: var(--slate); }
 .store-featured .prod-grid { gap: 12px; }
 .store-featured .prod { overflow: hidden; color: #142334; background: white; border: 1px solid #cad4e0; border-radius: var(--radius); }
 .store-featured .prod:hover { border-color: #165eaa; }
