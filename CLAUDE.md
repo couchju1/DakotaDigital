@@ -78,8 +78,10 @@ Done (all on `main` and live on the preview):
 - Site-wide: social and phone strip in the header, payment badges in the footer, "Need a hand?" bubble, About Us in the main nav.
 - Dash Finder moved to its own page, `shop-by-vehicle.html`.
 - Careers page rebuilt with real photos, roles linked to HireClick and benefits.
-- About page Awards section: 11 awards from 2011 to 2025, each linked to its source.
+- About page Awards section: 11 awards from 2011 to 2025, each linked to its source, placed above the shop tour. The two 2025 truck awards use the exact product photos from the catalog.
 - Dash Builder removed.
+- Fixes on 2026-12-02: one `h1` on the homepage, equal-width Featured Systems cards on phones and tablets, side gutter on the category pills and "As seen in" strip, section headings clear the sticky header on jump links, unused intro video deleted.
+- Dark buttons use the gauge line card color: `--slate` and `--slate-line` in `styles.css`.
 - indexable switch, set to false.
 
 Next:
