@@ -848,6 +848,16 @@ body.has-dock .quick-help { bottom: 92px; }
 .section-intro { color: var(--muted); max-width: 44em; margin-bottom: 20px; }
 .fine { color: var(--muted-2); font-size: 15px; margin-top: 14px; }
 
+/* ---------- Careers: alternating section bands, from the Dakota Digital logo's blue gradient ---------- */
+.career-band { width: 100%; }
+.career-band .page-section { padding-top: 48px; padding-bottom: 48px; }
+.career-band.band-panel { background: var(--panel); }
+.career-band.band-blue-deep { background: linear-gradient(135deg, #0F2A4A 0%, #0E0F11 70%); }
+.career-band.band-blue-deep h2 { color: #E3F0FF; }
+.career-band.band-blue-light { background: linear-gradient(135deg, #16314F 0%, #121418 75%); }
+.career-band.band-blue-light h2 { color: #E3F0FF; }
+.help-band.band-blue-deep { background: linear-gradient(135deg, #0F2A4A 0%, #0E0F11 70%); border-color: var(--line-2); }
+
 .tiles { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 .tiles-compact { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .tile {
