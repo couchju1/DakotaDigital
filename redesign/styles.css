@@ -1303,7 +1303,7 @@ body.has-dock .site-footer { padding-bottom: 84px; }
 .store-featured .prod-price::after { content: '→' / ''; float: right; color: #165eaa; }
 @media (max-width: 899px) {
   .store-featured .prod-grid {
-    display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 72%);
+    display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(220px, 72%);
     overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
     padding-bottom: 6px;
   }
