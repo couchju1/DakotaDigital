@@ -857,6 +857,16 @@ body.has-dock .quick-help { bottom: 92px; }
 .career-band.band-blue-light { background: linear-gradient(135deg, #16314F 0%, #121418 75%); }
 .career-band.band-blue-light h2 { color: #E3F0FF; }
 .help-band.band-blue-deep { background: linear-gradient(135deg, #0F2A4A 0%, #0E0F11 70%); border-color: var(--line-2); }
+.hero-media-rev { }
+@media (min-width: 900px) { .hero-media-rev { grid-template-columns: 1fr 1.1fr; } }
+.career-band.band-light { background: #D7E7F5; }
+.career-band.band-light h2, .career-band.band-light h3 { color: #0B1C33; }
+.career-band.band-light p, .career-band.band-light .section-intro { color: #2B3A4E; }
+.why-work-grid { display: grid; gap: 28px; margin-top: 16px; }
+@media (min-width: 900px) { .why-work-grid { grid-template-columns: 1fr 1.7fr; align-items: start; gap: 48px; } }
+.why-work-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.why-work-list h3 { margin: 0 0 4px; font-size: 19px; }
+.why-work-list p { margin: 0; }
 
 .numbered-list { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 20px; counter-reset: num; }
 .numbered-list li { display: flex; gap: 16px; counter-increment: num; }

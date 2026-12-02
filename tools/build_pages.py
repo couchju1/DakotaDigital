@@ -737,15 +737,15 @@ def careers():
     def band(cls, inner):
         return f'    <div class="career-band {cls}">\n{inner}\n    </div>'
     body = '\n'.join([
-        f'''    <div class="wrap page-hero page-hero-media">
-      <div>
-        <p class="eyebrow">Careers</p>
-        <h1>Dakota Digital Careers</h1>
-        <p class="lede">Join a hands-on, innovative team building high quality digital instrumentation for custom vehicles and motorcycles, in a steady, friendly, collaborative shop.</p>
-        <div class="cta-row"><a class="btn btn-primary" href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">See open positions</a></div>
-      </div>
-      <img src="img/tour/art_4.webp" alt="Ross Ortman, president and founder, in his office" width="1000" height="666">
-    </div>''',
+        band('band-blue-deep', f'''      <div class="wrap page-hero page-hero-media hero-media-rev">
+        <img src="img/tour/art_3.webp" alt="Aerial view of the Dakota Digital headquarters in Sioux Falls" width="1000" height="667">
+        <div>
+          <p class="eyebrow">Careers</p>
+          <h1>Dakota Digital Careers</h1>
+          <p class="lede">Ready to be a part of something bigger? For nearly 40 years, Dakota Digital has pioneered the design and manufacture of high-performance electronic instrumentation systems&mdash;from muscle cars and hot rods to motorcycles and ATVs.</p>
+          <div class="cta-row"><a class="btn btn-primary" href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">Explore open positions</a></div>
+        </div>
+      </div>'''),
         band('band-panel', '''      <div class="wrap">
         <ul class="stats stats-wide">
           <li><strong>1986</strong><span>in business since</span></li>
@@ -756,21 +756,26 @@ def careers():
       </div>'''),
         '''    <div class="wrap page-section page-hero-media">
       <div>
+        <p class="eyebrow">Unmatched cutting-edge gauges</p>
         <h2>Our core focus</h2>
-        <p class="section-intro">Dakota Digital designs and builds aftermarket digital instrumentation for cars, trucks and motorcycles, built in Sioux Falls, South Dakota since 1986. Designing and manufacturing innovative products is our passion, and most of it happens in-house, from circuit boards to CNC-machined bezels. Ross Ortman, president and founder, oversees every part of the business, from the production floor to the R&amp;D lab.</p>
+        <p class="section-intro">At Dakota Digital, we're passionate about designing and manufacturing world-class electronic instrumentation systems that elevate the form, function and legacy of custom and performance vehicles. Founded in Sioux Falls, South Dakota in 1986, Dakota Digital is widely recognized as an industry leader in digital gauges and instrumentation systems, with most of manufacturing handled in-house, from circuit boards to CNC-machined bezels.</p>
         <div class="cta-row"><a class="btn btn-ghost" href="about.html">About Dakota Digital</a></div>
       </div>
-      <img src="img/tour/fac_12385.webp" alt="Circuit board under an inspection magnifier" loading="lazy">
+      <img src="img/cmp/vfd3.webp" alt="VFD3 digital gauge cluster display" loading="lazy">
     </div>''',
-        band('band-blue-deep', '''    <section class="wrap page-section" aria-labelledby="why-work-at-dakota-digital">
-      <h2 id="why-work-at-dakota-digital">Why work at Dakota Digital</h2>
-      <div class="cta-row"><a class="btn btn-primary" href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">View open positions</a></div>
-      <ol class="numbered-list">
-        <li><div><h3>Craftsmanship you can see</h3><p>If you take pride in craftsmanship, you'll see your work turn into striking dash clusters at car shows.</p></div></li>
-        <li><div><h3>Products people love</h3><p>Lifetime warranties, good looks and real install support keep customers impressed.</p></div></li>
-        <li><div><h3>Built in-house</h3><p>Circuit boards, CNC-machined bezels, UV-printed gauge faces and laser-cut lenses: most of manufacturing stays under our own roof for tight quality control.</p></div></li>
-        <li><div><h3>Recognized in the industry</h3><p>2 SEMA Show awards in 2024: Best Engineered Product (Velocity Commander cruise control) and Best New Powersports Product (MLX-5000). <a href="https://www.sema.org/news-media/press-release/sema-announces-new-product-award-winners-5" target="_blank" rel="noopener">Source</a>.</p></div></li>
-      </ol>
+        band('band-light', '''    <section class="wrap page-section" aria-labelledby="why-work-at-dakota-digital">
+      <div class="why-work-grid">
+        <div>
+          <h2 id="why-work-at-dakota-digital">Why work at Dakota Digital?</h2>
+          <div class="cta-row"><a class="btn btn-primary" href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">View open positions</a></div>
+        </div>
+        <ol class="why-work-list">
+          <li><h3>1. Be part of a craftsmanship-driven legacy</h3><p>At Dakota Digital, you're not just building parts&mdash;you're contributing to products that power award-winning hot rods, motorcycles and performance machines around the world. Employees take pride in seeing their work featured in top builds and car shows.</p></li>
+          <li><h3>2. Work where innovation happens in-house</h3><p>From circuit design to CNC machining, most of manufacturing is done under one roof in Sioux Falls. That means real collaboration across departments, faster feedback, and the satisfaction of seeing your ideas come to life.</p></li>
+          <li><h3>3. Enjoy a family-oriented, team-first culture</h3><p>Despite shipping products nationwide, Dakota Digital has kept a close-knit shop feel. Leadership is approachable, and the team values honesty, quality and mutual respect.</p></li>
+          <li><h3>4. Build a career with stability and growth</h3><p>With nearly 40 years of steady growth, Dakota Digital offers long-term job security. Whether you're on the production floor or in engineering, there are opportunities to advance, cross-train and develop new skills.</p></li>
+        </ol>
+      </div>
     </section>'''),
         section('Roles on the floor', '''      <p class="section-intro">Current openings are centered on our Sioux Falls production floor, spanning electronics, machining and assembly.</p>
       <ul class="hero-facts">
