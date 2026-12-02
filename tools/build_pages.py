@@ -58,6 +58,21 @@ def localize_links(s):
 
 PHONE = '(800) 852-3228'
 
+# Social accounts: shared by the compact header strip and the footer link list.
+SOCIAL = [
+    ('https://www.facebook.com/DakotaDigitalGauges/', 'Facebook',
+     '<path d="M15 8.5h2V5.5h-2c-2 0-3.5 1.3-3.5 3.5v2H9.5V14H11.5v7H14V14h2.2l.4-3H14V9c0-.8.3-1.5 1-1.5Z"/>'),
+    ('https://instagram.com/dakota_digital', 'Instagram',
+     '<rect x="4.5" y="4.5" width="15" height="15" rx="4"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.4" cy="7.6" r="1" fill="currentColor" stroke="none"/>'),
+    ('https://www.youtube.com/user/DakotaDigitalTV', 'YouTube',
+     '<rect x="3.5" y="6.5" width="17" height="11" rx="3"/><path d="M10.5 9.8v4.4l4-2.2Z" fill="currentColor" stroke="none"/>'),
+    ('https://x.com/dakotadigital', 'X',
+     '<path d="m6 6 12 12M18 6 6 18"/>'),
+]
+
+# Payment methods accepted (confirmed in faq.html). Text badges, not brand logos, so nothing is invented or trademarked.
+PAYMENTS = ['Visa', 'Mastercard', 'Amex', 'Discover']
+
 # Search index entries collected while pages are built: kind, title, sub, url, extra keywords.
 SEARCH = []
 
@@ -93,7 +108,16 @@ def header(active=''):
     items = '\n'.join(
         f'        <li><a href="{href}"{" aria-current=\"page\"" if key == active else ""}>{label}</a></li>'
         for href, label, key in NAV)
+    social = '\n'.join(
+        f'        <li><a href="{href}" aria-label="{label} (opens in a new tab)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true">{svg}</svg></a></li>'
+        for href, label, svg in SOCIAL)
     return f'''  <header class="site-header">
+    <div class="wrap header-top">
+      <ul class="social-compact" aria-label="Dakota Digital on social media">
+{social}
+      </ul>
+      <a class="header-tel" href="{TEL}">{PHONE}</a>
+    </div>
     <div class="wrap header-row">
       <a class="logo" href="index.html" aria-label="Dakota Digital home">
         <img src="img/logo.png" alt="Dakota Digital" width="382" height="85">
@@ -142,6 +166,8 @@ def footer():
 {chr(10).join(f'          <li><a href="{h}">{l}</a></li>' for h, l in links)}
         </ul>
       </nav>''' for title, links in FOOTER)
+    social = '\n'.join(f'        <li><a href="{href}" target="_blank" rel="noopener">{label}</a></li>' for href, label, _ in SOCIAL)
+    payments = ''.join(f'<li>{p}</li>' for p in PAYMENTS)
     return f'''  <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
@@ -157,11 +183,9 @@ def footer():
     </div>
     <div class="wrap footer-bottom">
       <p>© Dakota Digital, Inc.</p>
+      <ul class="payments" aria-label="Accepted payment methods">{payments}</ul>
       <ul class="social" aria-label="Social media">
-        <li><a href="https://www.facebook.com/DakotaDigitalGauges/">Facebook</a></li>
-        <li><a href="https://instagram.com/dakota_digital">Instagram</a></li>
-        <li><a href="https://www.youtube.com/user/DakotaDigitalTV">YouTube</a></li>
-        <li><a href="https://x.com/dakotadigital">X</a></li>
+{social}
       </ul>
     </div>
   </footer>'''
@@ -179,6 +203,55 @@ MENU_JS = '''  <script src="garage.js"></script>
       nav.classList.toggle('open', !open);
     });
   </script>'''
+
+
+def quick_help():
+    return f'''<!-- quick-help -->
+  <div class="quick-help" id="quick-help">
+    <button type="button" class="qh-toggle" id="qh-toggle" aria-expanded="false" aria-controls="qh-panel">
+      <svg class="qh-icon-chat" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V6a1 1 0 0 1 1-1Z"/></svg>
+      <svg class="qh-icon-close" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="m6 6 12 12M18 6 6 18"/></svg>
+      <span class="sr-only">Need help? Quick contact options</span>
+    </button>
+    <div class="qh-panel" id="qh-panel" role="dialog" aria-label="Quick contact options" hidden>
+      <h2>Need a hand?</h2>
+      <a class="qh-item" href="{TEL}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <span><strong>{PHONE}</strong>Talk to a tech in Sioux Falls. Mon–Fri, 8am–5pm Central.</span>
+      </a>
+      <a class="qh-item" href="support.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13l-3-2H6a2 2 0 0 1-2-2Z"/></svg>
+        <span><strong>Manuals and FAQs</strong>Install guides, wiring and troubleshooting.</span>
+      </a>
+      <a class="qh-item" href="contact.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4Z"/><path d="m4 7 8 6 8-6"/></svg>
+        <span><strong>Send us a message</strong>We reply during business hours.</span>
+      </a>
+    </div>
+  </div>
+  <script>
+    (function () {{
+      const toggle = document.getElementById('qh-toggle');
+      const panel = document.getElementById('qh-panel');
+      if (!toggle || !panel) return;
+      const chatIcon = toggle.querySelector('.qh-icon-chat');
+      const closeIcon = toggle.querySelector('.qh-icon-close');
+      toggle.addEventListener('click', () => {{
+        const open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        panel.hidden = open;
+        chatIcon.hidden = !open;
+        closeIcon.hidden = open;
+      }});
+      document.addEventListener('click', (e) => {{
+        if (toggle.getAttribute('aria-expanded') === 'true' && !e.target.closest('#quick-help')) toggle.click();
+      }});
+      document.addEventListener('keydown', (e) => {{
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') toggle.click();
+      }});
+    }})();
+  </script>
+<!-- /quick-help -->'''
 
 
 def page(slug, title, desc, active, body, canonical, script=''):
@@ -207,6 +280,8 @@ def page(slug, title, desc, active, body, canonical, script=''):
   </main>
 
 {footer()}
+
+{quick_help()}
 
 {MENU_JS}
 {script}</body>
@@ -988,15 +1063,24 @@ def sync_chrome():
         s = p.read_text(encoding='utf-8')
         s = re.sub(r'  <header class="site-header">.*?</header>', lambda m: header(active), s, count=1, flags=re.S)
         s = re.sub(r'  <footer class="site-footer">.*?</footer>', lambda m: footer(), s, count=1, flags=re.S)
+        if re.search(r'<!-- quick-help -->.*?<!-- /quick-help -->', s, flags=re.S):
+            s = re.sub(r'<!-- quick-help -->.*?<!-- /quick-help -->', lambda m: quick_help(), s, count=1, flags=re.S)
+        else:
+            s = re.sub(r'(  </footer>)', lambda m: m.group(1) + '\n\n' + quick_help(), s, count=1)
         s = re.sub(r'  <meta name="robots"[^>]*>\n', '', s)
         viewport = '  <meta name="viewport" content="width=device-width, initial-scale=1">\n'
         s = s.replace(viewport, viewport + ROBOTS_META, 1)
         p.write_text(localize_links(s), encoding='utf-8')
     # Catalog pages share the footer. Their bodies need the crawl cache (build_catalog.py), the footer doesn't.
     shop_footer = re.sub(r'\b(href|src)="(?!https?:|#|tel:|mailto:|data:|/)([^"]*)"', lambda m: f'{m.group(1)}="../{m.group(2)}"', footer())
+    shop_quick_help = re.sub(r'\b(href|src)="(?!https?:|#|tel:|mailto:|data:|/)([^"]*)"', lambda m: f'{m.group(1)}="../{m.group(2)}"', quick_help())
     for f in sorted((SITE / 'shop').glob('*.html')):
         s = f.read_text(encoding='utf-8')
         new = re.sub(r'  <footer class="site-footer">.*?</footer>', lambda m: shop_footer, s, count=1, flags=re.S)
+        if re.search(r'<!-- quick-help -->.*?<!-- /quick-help -->', new, flags=re.S):
+            new = re.sub(r'<!-- quick-help -->.*?<!-- /quick-help -->', lambda m: shop_quick_help, new, count=1, flags=re.S)
+        else:
+            new = re.sub(r'(  </footer>)', lambda m: m.group(1) + '\n\n' + shop_quick_help, new, count=1)
         if new != s:
             f.write_text(new, encoding='utf-8')
     # Dash Finder: car category -> local catalog page
