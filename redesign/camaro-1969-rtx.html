@@ -107,7 +107,7 @@
 
     <nav id="nav" class="main-nav" aria-label="Main">
       <ul class="wrap">
-        <li><a href="index.html#finder">Shop by vehicle</a></li>
+        <li><a href="shop-by-vehicle.html">Shop by vehicle</a></li>
         <li><a href="automotive.html">Automotive</a></li>
         <li><a href="motorcycle.html">Motorcycle</a></li>
         <li><a href="universal.html">Universal gauges</a></li>
@@ -441,6 +441,7 @@
       <nav aria-label="Shop">
         <h2>Shop</h2>
         <ul>
+          <li><a href="shop-by-vehicle.html">Shop by vehicle</a></li>
           <li><a href="dash-builder.html">Dash Builder</a></li>
           <li><a href="automotive.html">Automotive</a></li>
           <li><a href="motorcycle.html">Motorcycle</a></li>
@@ -556,7 +557,7 @@
         } else {
           const other = car.codes.includes(series);
           fit.className = 'fit fit-no';
-          fit.innerHTML = `${WARN}<p><strong>Doesn't fit your ${car.label}.</strong> This kit is for the ${forLabel} only. <a href="index.html#finder">${other ? 'See the RTX for your car' : 'See what fits your car'}</a></p>`;
+          fit.innerHTML = `${WARN}<p><strong>Doesn't fit your ${car.label}.</strong> This kit is for the ${forLabel} only. <a href="shop-by-vehicle.html">${other ? 'See the RTX for your car' : 'See what fits your car'}</a></p>`;
         }
       });
     })();

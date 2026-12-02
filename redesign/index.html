@@ -90,7 +90,7 @@
 
     <nav id="nav" class="main-nav" aria-label="Main">
       <ul class="wrap">
-        <li><a href="index.html#finder">Shop by vehicle</a></li>
+        <li><a href="shop-by-vehicle.html">Shop by vehicle</a></li>
         <li><a href="automotive.html">Automotive</a></li>
         <li><a href="motorcycle.html">Motorcycle</a></li>
         <li><a href="universal.html">Universal gauges</a></li>
@@ -117,7 +117,7 @@
               <h1 id="hero-title">The dash.<br>Redefined.</h1>
               <p>Direct-fit and universal gauge systems for classic cars, trucks and motorcycles. Designed and built in Sioux Falls, South Dakota.</p>
               <div class="cta-row">
-                <a class="btn btn-primary" href="#finder">Find my fit <span aria-hidden="true">→</span></a>
+                <a class="btn btn-primary" href="shop-by-vehicle.html">Find my fit <span aria-hidden="true">→</span></a>
                 <a class="btn btn-ghost" href="#featured">Shop gauge systems</a>
               </div>
             </div>
@@ -136,7 +136,7 @@
               <p>RTX gauges keep the stock cluster's look at rest, then switch to a full digital readout once you're running. Direct-fit for your dash, from $1,765.</p>
               <div class="cta-row">
                 <a class="btn btn-primary" href="shop/rtx-series-c706.html">Shop RTX systems <span aria-hidden="true">→</span></a>
-                <a class="btn btn-ghost" href="#finder">Find my fit</a>
+                <a class="btn btn-ghost" href="shop-by-vehicle.html">Find my fit</a>
               </div>
             </div>
             <a class="shop-hero-product" href="shop/rtx-series-c706.html">
@@ -201,7 +201,7 @@
 
     <div class="store-fit"><div class="wrap">
       <div><strong>Start with your vehicle</strong><p>See which gauge systems fit your dash before you shop.</p></div>
-      <a class="btn btn-primary" href="#finder">Open vehicle finder <span aria-hidden="true">→</span></a>
+      <a class="btn btn-primary" href="shop-by-vehicle.html">Open vehicle finder <span aria-hidden="true">→</span></a>
     </div></div>
 
     <section class="store-catalog" aria-labelledby="cats-title">
@@ -261,53 +261,6 @@
           <strong>VFD3</strong><span>Bright all-digital displays</span><em>From $705</em></a></li>
       </ul>
     </section>
-
-    <!-- Dash Finder -->
-    <div id="finder" class="wrap finder">
-      <section class="finder-pick" aria-labelledby="finder-title">
-        <p class="eyebrow">Shop by vehicle</p>
-        <h2 id="finder-title" class="finder-title">Which gauges fit your car?</h2>
-        <p class="lede">Pick your car and its years. You'll see every system we build for that dash and how each one looks with the key on.</p>
-
-        <h2 class="step" id="step-car"><span>1</span> Your car</h2>
-        <div class="chips" role="group" aria-labelledby="step-car" data-list="car"></div>
-
-        <h2 class="step" id="step-years"><span>2</span> Years</h2>
-        <div class="chips chips-years" role="group" aria-labelledby="step-years" data-list="years"></div>
-
-        <h2 class="step" id="step-look"><span>3</span> Pick a look <small data-out="fit"></small></h2>
-        <div class="looks" role="group" aria-labelledby="step-look" data-list="looks"></div>
-      </section>
-
-      <section class="preview" aria-label="Key on preview">
-        <div class="preview-head">
-          <p class="preview-kicker">Key on preview</p>
-          <p class="preview-title" data-out="title" aria-live="polite"></p>
-        </div>
-
-        <div class="gauge" data-out="gauge"></div>
-
-        <div class="speed">
-          <label for="spd">Drag to take it for a spin</label>
-          <input id="spd" type="range" min="0" max="120" step="1" value="65">
-        </div>
-
-        <div class="lights" data-out="lights" role="group" aria-label="Lighting color">
-          <span>Lighting color</span>
-          <div class="swatches" data-list="lights"></div>
-        </div>
-
-        <div class="preview-info">
-          <h2><span data-out="name"></span> <small data-out="tag"></small></h2>
-          <p data-out="body"></p>
-          <div class="preview-ctas">
-            <a class="btn btn-primary" data-out="shop" href="#">See systems</a>
-            <a class="btn btn-ghost" data-out="dash" href="dash-builder.html" hidden>See it in your dash</a>
-            <a class="link" href="contact.html">Ask us what fits</a>
-          </div>
-        </div>
-      </section>
-    </div>
 
     <section id="featured" class="store-featured" aria-labelledby="featured-title">
       <div class="wrap featured">
@@ -637,6 +590,7 @@
       <nav aria-label="Shop">
         <h2>Shop</h2>
         <ul>
+          <li><a href="shop-by-vehicle.html">Shop by vehicle</a></li>
           <li><a href="dash-builder.html">Dash Builder</a></li>
           <li><a href="automotive.html">Automotive</a></li>
           <li><a href="motorcycle.html">Motorcycle</a></li>
@@ -730,7 +684,6 @@
 
   <script src="garage.js"></script>
   <script src="search.js"></script>
-  <script src="dash-finder.js"></script>
   <script src="builds.js"></script>
   <script>
     // Mobile menu

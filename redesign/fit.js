@@ -43,7 +43,7 @@
       strip.innerHTML = `${ICON.car}<p><strong>Made for the ${car.platform.label}.</strong> Check the years and notes below, or <a href="tel:+18008523228">call us</a> to confirm.</p>`;
     } else {
       strip.className = 'fit fit-no';
-      strip.innerHTML = `${ICON.no}<p><strong>Doesn't fit your ${car.label}.</strong> <a href="${BASE}index.html#finder">See what fits your car</a></p>`;
+      strip.innerHTML = `${ICON.no}<p><strong>Doesn't fit your ${car.label}.</strong> <a href="${BASE}shop-by-vehicle.html">See what fits your car</a></p>`;
     }
   };
 

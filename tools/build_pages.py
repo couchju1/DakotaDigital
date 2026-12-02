@@ -84,7 +84,7 @@ TEL = 'tel:+18008523228'
 # ---------- Shared chrome ----------
 
 NAV = [
-    ('index.html#finder', 'Shop by vehicle', 'finder'),
+    ('shop-by-vehicle.html', 'Shop by vehicle', 'shop-by-vehicle'),
     ('automotive.html', 'Automotive', 'automotive'),
     ('motorcycle.html', 'Motorcycle', 'motorcycle'),
     ('universal.html', 'Universal gauges', 'universal'),
@@ -95,7 +95,7 @@ NAV = [
 ]
 
 FOOTER = [
-    ('Shop', [('dash-builder.html', 'Dash Builder'), ('automotive.html', 'Automotive'), ('motorcycle.html', 'Motorcycle'), ('universal.html', 'Universal gauges'),
+    ('Shop', [('shop-by-vehicle.html', 'Shop by vehicle'), ('dash-builder.html', 'Dash Builder'), ('automotive.html', 'Automotive'), ('motorcycle.html', 'Motorcycle'), ('universal.html', 'Universal gauges'),
               ('efi.html', 'EFI and add-ons'), ('clearance.html', 'Clearance'), ('sitemap.html', 'Site map')]),
     ('Company', [('about.html', 'About and shop tour'), ('builds.html', 'Feature builds'), ('builds-40.html', '40 builds for 40 years'), ('media.html', 'Media coverage'),
                  ('careers.html', 'Careers'), ('contact.html', 'Contact us')]),
@@ -336,6 +336,61 @@ def help_band():
 
 # ---------- Pages ----------
 
+def shop_by_vehicle():
+    body = '''    <div class="wrap page-hero">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Shop by vehicle</li></ol></nav>
+    </div>
+    <div id="finder" class="wrap finder">
+      <section class="finder-pick" aria-labelledby="finder-title">
+        <p class="eyebrow">Shop by vehicle</p>
+        <h1 id="finder-title" class="finder-title">Which gauges fit your car?</h1>
+        <p class="lede">Pick your car and its years. You'll see every system we build for that dash and how each one looks with the key on.</p>
+
+        <h2 class="step" id="step-car"><span>1</span> Your car</h2>
+        <div class="chips" role="group" aria-labelledby="step-car" data-list="car"></div>
+
+        <h2 class="step" id="step-years"><span>2</span> Years</h2>
+        <div class="chips chips-years" role="group" aria-labelledby="step-years" data-list="years"></div>
+
+        <h2 class="step" id="step-look"><span>3</span> Pick a look <small data-out="fit"></small></h2>
+        <div class="looks" role="group" aria-labelledby="step-look" data-list="looks"></div>
+      </section>
+
+      <section class="preview" aria-label="Key on preview">
+        <div class="preview-head">
+          <p class="preview-kicker">Key on preview</p>
+          <p class="preview-title" data-out="title" aria-live="polite"></p>
+        </div>
+
+        <div class="gauge" data-out="gauge"></div>
+
+        <div class="speed">
+          <label for="spd">Drag to take it for a spin</label>
+          <input id="spd" type="range" min="0" max="120" step="1" value="65">
+        </div>
+
+        <div class="lights" data-out="lights" role="group" aria-label="Lighting color">
+          <span>Lighting color</span>
+          <div class="swatches" data-list="lights"></div>
+        </div>
+
+        <div class="preview-info">
+          <h2><span data-out="name"></span> <small data-out="tag"></small></h2>
+          <p data-out="body"></p>
+          <div class="preview-ctas">
+            <a class="btn btn-primary" data-out="shop" href="#">See systems</a>
+            <a class="btn btn-ghost" data-out="dash" href="dash-builder.html" hidden>See it in your dash</a>
+            <a class="link" href="contact.html">Ask us what fits</a>
+          </div>
+        </div>
+      </section>
+    </div>'''
+    return page('shop-by-vehicle', 'Which Gauges Fit Your Car? | Shop by Vehicle | Dakota Digital',
+                "Pick your car and its years to see every Dakota Digital gauge system built for that dash, with a live key-on preview.",
+                'shop-by-vehicle', body, SITE_URL + 'shop-by-vehicle.html',
+                script='  <script src="dash-finder.js"></script>\n')
+
+
 def automotive():
     gm = [(408, 'All Chevy and GM'), (420, '1932-57 Chevy full-size car'), (421, '1940-72 Chevy and GMC pickup / Suburban'),
           (784, '1973-98 GM trucks'), (422, 'Camaro'), (423, 'Caprice / Impala'), (424, 'Chevelle / Malibu'),
@@ -364,7 +419,7 @@ def automotive():
         hero('Automotive', 'Gauges for cars and trucks',
              'Direct-fit gauge systems for classic Chevy, Ford, Mopar and more, plus universal panels for custom dashes. '
              'Start with your car, or browse by make below.',
-             '<a class="btn btn-primary" href="index.html#finder">Find gauges for my car</a>'
+             '<a class="btn btn-primary" href="shop-by-vehicle.html">Find gauges for my car</a>'
              f'<a class="btn btn-ghost" href="{cat(712)}">New automotive products</a>'),
         section('Chevrolet and GM', t(gm)),
         section('Ford, Lincoln and Mercury', t(ford)),
@@ -754,7 +809,7 @@ def builds():
     body = '\n'.join([
         hero('Feature builds', 'Cars and bikes running our gauges',
              f'{len(items)} builds from shops like Ring Brothers, Kindig-It, ICON and Revology. Tap any build for the full story.',
-             '<a class="btn btn-primary" href="index.html#finder">Find gauges for my car</a>'),
+             '<a class="btn btn-primary" href="shop-by-vehicle.html">Find gauges for my car</a>'),
         f'''    <section class="wrap page-section" aria-label="All builds">
       <ul class="build-grid">
 {cards}
@@ -779,7 +834,7 @@ def builds40():
     body = '\n'.join([
         hero('1986 to 2026', '40 builds for 40 years',
              'Dakota Digital has built gauges in Sioux Falls since 1986. To mark 40 years, here are 40 of our favorite feature builds from the shops and owners who run our instruments.',
-             '<a class="btn btn-primary" href="index.html#finder">Find gauges for my car</a><a class="btn btn-ghost" href="about.html">Our story</a>'),
+             '<a class="btn btn-primary" href="shop-by-vehicle.html">Find gauges for my car</a><a class="btn btn-ghost" href="about.html">Our story</a>'),
         f'''    <section class="wrap page-section" aria-label="The 40 builds">
       <ol class="build-grid build-forty">
 {cards}
@@ -1071,12 +1126,14 @@ def sync_chrome():
         viewport = '  <meta name="viewport" content="width=device-width, initial-scale=1">\n'
         s = s.replace(viewport, viewport + ROBOTS_META, 1)
         p.write_text(localize_links(s), encoding='utf-8')
-    # Catalog pages share the footer. Their bodies need the crawl cache (build_catalog.py), the footer doesn't.
+    # Catalog pages share the header and footer. Their bodies need the crawl cache (build_catalog.py), the chrome doesn't.
+    shop_header = re.sub(r'\b(href|src)="(?!https?:|#|tel:|mailto:|data:|/)([^"]*)"', lambda m: f'{m.group(1)}="../{m.group(2)}"', header(''))
     shop_footer = re.sub(r'\b(href|src)="(?!https?:|#|tel:|mailto:|data:|/)([^"]*)"', lambda m: f'{m.group(1)}="../{m.group(2)}"', footer())
     shop_quick_help = re.sub(r'\b(href|src)="(?!https?:|#|tel:|mailto:|data:|/)([^"]*)"', lambda m: f'{m.group(1)}="../{m.group(2)}"', quick_help())
     for f in sorted((SITE / 'shop').glob('*.html')):
         s = f.read_text(encoding='utf-8')
-        new = re.sub(r'  <footer class="site-footer">.*?</footer>', lambda m: shop_footer, s, count=1, flags=re.S)
+        new = re.sub(r'  <header class="site-header">.*?</header>', lambda m: shop_header, s, count=1, flags=re.S)
+        new = re.sub(r'  <footer class="site-footer">.*?</footer>', lambda m: shop_footer, new, count=1, flags=re.S)
         if re.search(r'<!-- quick-help -->.*?<!-- /quick-help -->', new, flags=re.S):
             new = re.sub(r'<!-- quick-help -->.*?<!-- /quick-help -->', lambda m: shop_quick_help, new, count=1, flags=re.S)
         else:
@@ -1091,13 +1148,13 @@ def sync_chrome():
 
 
 if __name__ == '__main__':
-    built = [automotive(), motorcycle(), universal(), efi(), clearance(), support(), faq(), contact(), about(),
+    built = [shop_by_vehicle(), automotive(), motorcycle(), universal(), efi(), clearance(), support(), faq(), contact(), about(),
              careers(), media(), builds(), builds40(), shipping(), privacy(), terms(), dash_builder()]
     print(f'Dash Builder: {builder_data()} products')
     built.append(sitemap(built))
     sync_chrome()
     write_robots()
-    pages = [('index.html#finder', 'Find gauges for your car', 'Dash Finder', 'shop by vehicle fitment fit'),
+    pages = [('shop-by-vehicle.html', 'Find gauges for your car', 'Dash Finder', 'shop by vehicle fitment fit'),
              ('dash-builder.html', 'See the gauges in your car', 'Dash Builder', 'dash builder preview lighting theme 3d'),
              ('automotive.html', 'Automotive', 'All makes', 'car truck'), ('motorcycle.html', 'Motorcycle', 'Harley and custom bikes', 'bike'),
              ('universal.html', 'Universal gauges', 'Custom dashes', 'custom street rod'), ('efi.html', 'EFI and add-ons', 'BIM expansion modules', 'efi obd'),

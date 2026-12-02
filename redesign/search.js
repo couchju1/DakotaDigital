@@ -154,7 +154,7 @@
       const car = window.DDGarage && window.DDGarage.get();
       const quick = [];
       if (car) quick.push({ ...index.find((e) => e.pid === car.pid && e.ri === car.ri), t: `Gauges for your ${car.label}`, s: 'Open the Dash Finder on your car' });
-      else quick.push({ t: 'Find gauges for your car', s: 'Pick your car and years in the Dash Finder', u: 'index.html#finder', g: 'car' });
+      else quick.push({ t: 'Find gauges for your car', s: 'Pick your car and years in the Dash Finder', u: 'shop-by-vehicle.html', g: 'car' });
       quick.push({ t: '1969 Camaro RTX Instruments', s: 'RTX-69C-CAM-X · $1,765', u: 'camaro-1969-rtx.html', g: 'product' });
       quick.push({ t: 'Install manuals and tech support', s: 'Manuals, videos and warranty', u: 'support.html', g: 'help' });
       quick.push({ t: 'How long will my order take?', s: 'Build times and shipping', u: 'shipping.html', g: 'help' });
@@ -199,7 +199,7 @@
       input.value = '';
       if (window.DDFinder) { window.DDFinder.show(o.pid, o.ri, s); return; }
       window.DDGarage.set({ pid: o.pid, ri: o.ri });
-      location.href = BASE + 'index.html#finder';
+      location.href = BASE + 'shop-by-vehicle.html';
       return;
     }
     close();
