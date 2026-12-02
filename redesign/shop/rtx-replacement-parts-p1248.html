@@ -204,6 +204,53 @@ Tremec/Ford Speed Generator 16k PPM.<br>
     </div>
   </footer>
 
+<!-- quick-help -->
+  <div class="quick-help" id="quick-help">
+    <button type="button" class="qh-toggle" id="qh-toggle" aria-expanded="false" aria-controls="qh-panel">
+      <svg class="qh-icon-chat" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V6a1 1 0 0 1 1-1Z"/></svg>
+      <svg class="qh-icon-close" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="m6 6 12 12M18 6 6 18"/></svg>
+      <span class="sr-only">Need help? Quick contact options</span>
+    </button>
+    <div class="qh-panel" id="qh-panel" role="dialog" aria-label="Quick contact options" hidden>
+      <h2>Need a hand?</h2>
+      <a class="qh-item" href="tel:+18008523228">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <span><strong>(800) 852-3228</strong>Talk to a tech in Sioux Falls. Mon–Fri, 8am–5pm Central.</span>
+      </a>
+      <a class="qh-item" href="../support.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13l-3-2H6a2 2 0 0 1-2-2Z"/></svg>
+        <span><strong>Manuals and FAQs</strong>Install guides, wiring and troubleshooting.</span>
+      </a>
+      <a class="qh-item" href="../contact.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4Z"/><path d="m4 7 8 6 8-6"/></svg>
+        <span><strong>Send us a message</strong>We reply during business hours.</span>
+      </a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const toggle = document.getElementById('qh-toggle');
+      const panel = document.getElementById('qh-panel');
+      if (!toggle || !panel) return;
+      const chatIcon = toggle.querySelector('.qh-icon-chat');
+      const closeIcon = toggle.querySelector('.qh-icon-close');
+      toggle.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        panel.hidden = open;
+        chatIcon.hidden = !open;
+        closeIcon.hidden = open;
+      });
+      document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') === 'true' && !e.target.closest('#quick-help')) toggle.click();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') toggle.click();
+      });
+    })();
+  </script>
+<!-- /quick-help -->
+
   <script src="../garage.js"></script>
   <script src="../search.js"></script>
   <script>
