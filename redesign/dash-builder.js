@@ -145,6 +145,8 @@
     const photo = $('photo');
     const src = theme ? theme[1] : prod.img;
     if (photo.getAttribute('src') !== src) { photo.src = src; $('fade-img').src = src; }
+    pendingGauge = src;
+    if (scene) scene.setGauge(src);
     photo.alt = theme ? `${prod.t}, lit up in the ${theme[0]} theme` : prod.t;
     $('photo-cap').textContent = `Real photo of the ${prod.k}${theme ? ` in the ${theme[0]} theme` : ''}.`;
     const dashKey = `${p.id}-${range()[0]}`;
@@ -177,6 +179,7 @@
   let failed = false;
   let reached = false;
   let caption = '';
+  let pendingGauge = null;
   const isPilot = () => state.pid === 'camaro' && range() && range()[0] === '1969';
 
   const reach = () => {
@@ -211,7 +214,7 @@
     if (loading || !wanted || !data || stage.hidden) return;
     loading = import('./dash-builder-3d.js')
       .then((m) => m.mount({ canvas: $('canvas'), stage, base: THREE_BASE, model: data.models.includes('camaro-69') ? 'models/camaro-69.glb' : null }))
-      .then((api) => { scene = api; onScroll(); })
+      .then((api) => { scene = api; onScroll(); if (pendingGauge) scene.setGauge(pendingGauge); })
       .catch(() => { failed = true; updateStage(); });
   };
   const intent = () => {

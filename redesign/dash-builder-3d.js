@@ -172,6 +172,35 @@ export async function mount({ canvas, stage, base, model }) {
   const { car, eye, cluster } = rig;
   scene.add(car);
 
+  // The real gauge photo, shown as a lit panel sitting at the cluster point so the dash reads the
+  // actual system and theme the visitor picked, live, as the camera climbs in. A plain product
+  // photo (not UV-mapped to the model), so it is placed as a facing plane, not baked onto the mesh.
+  const GAUGE_ASPECT = 728 / 441; // img/shop product photos
+  const gaugeMat = new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, toneMapped: false, depthWrite: false, side: THREE.DoubleSide });
+  const gaugeW = 0.42;
+  const gaugePlane = new THREE.Mesh(new THREE.PlaneGeometry(gaugeW, gaugeW / GAUGE_ASPECT), gaugeMat);
+  const toEye = eye.clone().sub(cluster).normalize();
+  gaugePlane.position.copy(cluster).addScaledVector(toEye, 0.035);
+  gaugePlane.lookAt(eye);
+  gaugePlane.rotateY(Math.PI); // face the right way for the model's local axes; side is doubled below as a safety net
+  gaugePlane.renderOrder = 1;
+  car.add(gaugePlane);
+  const gaugeLoader = new THREE.TextureLoader();
+  let gaugeToken = 0;
+  const setGauge = (url) => {
+    if (!url) { gaugeMat.opacity = 0; return; }
+    const token = ++gaugeToken;
+    gaugeLoader.load(url, (tex) => {
+      if (token !== gaugeToken) { tex.dispose(); return; }
+      tex.colorSpace = THREE.SRGBColorSpace;
+      if (gaugeMat.map) gaugeMat.map.dispose();
+      gaugeMat.map = tex;
+      gaugeMat.opacity = 1;
+      gaugeMat.needsUpdate = true;
+      request();
+    });
+  };
+
   const camera = new THREE.PerspectiveCamera(36, 1, 0.05, 60);
   const start = new THREE.Vector3();
   const startLook = new THREE.Vector3(0, 0.62, 0);
@@ -249,5 +278,6 @@ export async function mount({ canvas, stage, base, model }) {
       progress = p;
       request();
     },
+    setGauge,
   };
 }
