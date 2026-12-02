@@ -740,19 +740,31 @@ def careers():
         <p class="eyebrow">Careers</p>
         <h1>Build the dash at the next car show</h1>
         <p class="lede">Join a hands-on, innovative team building high quality digital instrumentation for custom vehicles and motorcycles, in a steady, friendly, collaborative shop.</p>
-        <div class="cta-row"><a class="btn btn-primary" href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">See open positions</a><a class="btn btn-ghost" href="about.html#tour">Tour the shop</a></div>
+        <div class="cta-row"><a class="btn btn-primary" href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">See open positions</a><a class="btn btn-ghost" href="about.html">About Dakota Digital</a></div>
       </div>
       <img src="img/tour/fac_12385.webp" alt="Circuit board under an inspection magnifier" width="1000" height="667">
     </div>''',
-        section('Why work here', '''      <div class="facts-grid">
+        section('What we do', '''      <p class="section-intro">Dakota Digital designs and builds aftermarket digital instrumentation for cars, trucks and motorcycles, built in Sioux Falls, South Dakota since 1986. Designing and manufacturing innovative products is our passion, and most of it happens in-house, from circuit boards to CNC-machined bezels. <a href="about.html">Take the shop tour</a>.</p>'''),
+        section('Why work here', '''      <div class="facts-grid facts-grid-4">
         <div><h3>Craftsmanship you can see</h3><p>If you take pride in craftsmanship, you'll see your work turn into striking dash clusters at car shows.</p></div>
         <div><h3>Products people love</h3><p>Lifetime warranties, good looks and real install support keep customers impressed.</p></div>
-        <div><h3>Solid benefits</h3><p>Health coverage, vision, dental, PTO and 401k.</p></div>
+        <div><h3>Built in-house</h3><p>Circuit boards, CNC-machined bezels, UV-printed gauge faces and laser-cut lenses: most of manufacturing stays under our own roof for tight quality control.</p></div>
+        <div><h3>Recognized in the industry</h3><p>2 SEMA Show awards in 2024: Best Engineered Product (Velocity Commander cruise control) and Best New Powersports Product (MLX-5000). <a href="https://www.sema.org/news-media/press-release/sema-announces-new-product-award-winners-5" target="_blank" rel="noopener">Source</a>.</p></div>
       </div>'''),
+        section('Benefits', '''      <p class="section-intro">A solid total package, not just a paycheck.</p>
+      <ul class="hero-facts">
+        <li>Health coverage</li>
+        <li>Vision</li>
+        <li>Dental</li>
+        <li>PTO</li>
+        <li>401(k)</li>
+      </ul>'''),
+        section('Where we work', '''      <p class="section-intro">Headquartered in Sioux Falls, South Dakota, across dual 40,000 square foot facilities, covering engineering, electronics manufacturing, CNC machining and an R&amp;D lab with a four-post lift, in-ground dyno and climate chamber, all under one roof.</p>
+      <address class="fine">Dakota Digital, Inc.<br>4510 W. 61st St. N.<br>Sioux Falls, SD 57107</address>'''),
         section('Inside the facility', '''      <div class="photo-grid photo-grid-3">
         <figure><img src="img/factory.webp" alt="Production floor from above" loading="lazy"></figure>
         <figure><img src="img/tour/fac_12383.webp" alt="Surface-mount electronics assembly line" loading="lazy"></figure>
-        <figure><img src="img/tour/fac_12386.webp" alt="Hands assembling small electronic parts" loading="lazy"></figure>
+        <figure><img src="img/tour/art_12.webp" alt="CNC machining center" loading="lazy"></figure>
       </div>'''),
         '''    <section class="wrap help-band" aria-label="Apply">
       <div><h2>Ready to apply?</h2><p>View and apply for every open position online.</p></div>
