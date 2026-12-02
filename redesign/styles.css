@@ -1296,7 +1296,7 @@ body.has-dock .site-footer { padding-bottom: 84px; }
 .store-featured .prod-grid { gap: 12px; }
 .store-featured .prod { overflow: hidden; color: #142334; background: white; border: 1px solid #cad4e0; border-radius: var(--radius); }
 .store-featured .prod:hover { border-color: #165eaa; }
-.store-featured .prod img { aspect-ratio: 17 / 11; object-fit: contain; background: #08090b; margin: 0 0 12px; border-radius: 0; transform: none; }
+.store-featured .prod img { aspect-ratio: 17 / 11; object-fit: cover; background: #08090b; margin: 0 0 12px; border-radius: 0; transform: none; }
 .store-featured .prod :is(.prod-line, strong, .prod-price) { margin-inline: 13px; }
 .store-featured .prod-line { color: #165eaa; }
 .store-featured .prod-price { border-top: 1px solid #d9e2ec; padding-block: 10px 13px; }
