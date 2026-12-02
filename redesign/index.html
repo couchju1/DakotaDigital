@@ -43,33 +43,7 @@
   </script>
 </head>
 <body>
-  <!-- Intro video. Hidden by default; the script below shows it once per visit.
-       Without JavaScript, with reduced motion or with Save-Data on, the homepage shows straight away. -->
-  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Intro video" hidden>
-    <video class="intro-video" id="intro-video" muted playsinline preload="auto"></video>
-    <div class="intro-controls">
-      <button class="intro-btn" type="button" id="intro-sound" aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="intro-wave" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path class="intro-x" d="m16 9 6 6m0-6-6 6"/></svg>
-        <span>Sound on</span>
-      </button>
-      <button class="intro-btn intro-skip" type="button" id="intro-skip">Skip intro
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 5 8 7-8 7M18 5v14"/></svg>
-      </button>
-    </div>
-  </div>
-  <script>
-    (function () {
-      var intro = document.getElementById('intro');
-      var seen = false;
-      try { seen = sessionStorage.getItem('dd-intro-seen') === '1'; } catch (e) {}
-      var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var saveData = navigator.connection && navigator.connection.saveData;
-      if (seen || reduce || saveData) { intro.remove(); return; }
-      intro.hidden = false;
-      document.documentElement.classList.add('intro-on');
-      document.getElementById('intro-video').src = 'video/intro.mp4';
-    })();
-  </script>
+
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -126,26 +100,30 @@
     <!-- Product hero: what we make, before anything else -->
     <section class="shop-hero" aria-labelledby="hero-title">
       <div class="wrap shop-hero-inner">
-      <img class="shop-hero-img" src="img/shop/prd-1394-2aeb25.webp" alt="Four GRFX gauge clusters for a 1967-68 Camaro, lit in green, orange, red and blue" width="728" height="485" fetchpriority="high">
       <div class="shop-hero-copy">
-        <p class="eyebrow">Gauges for classic cars, trucks and motorcycles</p>
-        <h1 id="hero-title">New gauges for your classic dash</h1>
-        <p>We design and build direct-fit and universal instrument systems in Sioux Falls, South Dakota. Analog, digital or both, with the oil, water and speed sensors in the box.</p>
+        <p class="eyebrow">Digital instrumentation · Since 1986</p>
+        <h1 id="hero-title">The dash.<br>Redefined.</h1>
+        <p>Direct-fit and universal gauge systems for classic cars, trucks and motorcycles. Designed and built in Sioux Falls, South Dakota.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="#featured">Shop gauge systems</a>
-          <a class="btn btn-ghost" href="#finder">Find what fits my car</a>
+          <a class="btn btn-primary" href="#finder">Find my fit <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#featured">Shop gauge systems</a>
         </div>
-        <ul class="hero-facts">
-          <li>Built in Sioux Falls since 1986</li>
-          <li>Sensors included</li>
-          <li><a href="tel:+18008523228">Talk to a tech: (800) 852-3228</a></li>
-        </ul>
       </div>
+      <a class="shop-hero-product" href="shop/grfx-67c-cam-1967-68-camaro-firebird-grfx-instruments-p1394.html">
+        <img class="shop-hero-img" src="img/shop/prd-1394-2aeb25.webp" alt="" width="728" height="485" fetchpriority="high">
+        <span>Shown: GRFX · 1967–68 Camaro / Firebird <b aria-hidden="true">→</b></span>
+      </a>
       </div>
     </section>
 
-    <section class="wrap cats" aria-labelledby="cats-title">
-      <h2 id="cats-title" class="sr-only">Shop by category</h2>
+    <div class="store-fit"><div class="wrap">
+      <div><strong>Start with your vehicle</strong><p>See which gauge systems fit your dash before you shop.</p></div>
+      <a class="btn btn-primary" href="#finder">Open vehicle finder <span aria-hidden="true">→</span></a>
+    </div></div>
+
+    <section class="store-catalog" aria-labelledby="cats-title">
+      <div class="wrap cats">
+      <h2 id="cats-title">Shop by category</h2>
       <a class="cat" href="automotive.html">
         <img src="img/shop/prd-1134-2c2016.webp" alt="" width="728" height="607" loading="lazy">
         <span class="cat-label">Cars and trucks</span>
@@ -162,6 +140,7 @@
         <img src="img/camera-dash.webp" alt="" width="1000" height="533" loading="lazy">
         <span class="cat-label">EFI and add-ons</span>
       </a>
+      </div>
     </section>
 
     <section class="wrap glines" aria-labelledby="glines-title">
@@ -188,11 +167,21 @@
       </ul>
     </section>
 
-    <section id="featured" class="wrap featured" aria-labelledby="featured-title">
+    <section id="featured" class="store-featured" aria-labelledby="featured-title">
+      <div class="wrap featured">
       <div class="section-head">
         <h2 id="featured-title">Featured systems</h2>
         <a class="link" href="automotive.html">Shop all cars and trucks</a>
       </div>
+      <div class="series-filters" role="group" aria-label="Filter featured systems by series" hidden>
+        <button type="button" data-series-filter="all" aria-pressed="true">All series</button>
+        <button type="button" data-series-filter="GRFX" aria-pressed="false">GRFX</button>
+        <button type="button" data-series-filter="RTX" aria-pressed="false">RTX</button>
+        <button type="button" data-series-filter="HDX" aria-pressed="false">HDX</button>
+        <button type="button" data-series-filter="VHX" aria-pressed="false">VHX</button>
+        <button type="button" data-series-filter="MLX" aria-pressed="false">MLX</button>
+      </div>
+      <p class="sr-only" id="featured-status" role="status"></p>
       <ul class="prod-grid">
         <li><a class="prod" href="shop/1955-56-chevy-car-rtx-instruments-p1134.html">
           <img src="img/shop/prd-1134-2c2016.webp" alt="" width="728" height="607" loading="lazy">
@@ -219,6 +208,7 @@
           <img src="img/shop/prd-1159-0d79f8.webp" alt="" width="780" height="455" loading="lazy">
           <span class="prod-line">MLX motorcycle</span><strong>MLX-8600 Series</strong><span class="prod-price">$1,710</span></a></li>
       </ul>
+      </div>
     </section>
 
     <!-- Dash Finder -->
@@ -568,50 +558,24 @@
       if (e.target.closest('a')) { menuBtn.setAttribute('aria-expanded', 'false'); nav.classList.remove('open'); }
     });
 
-    // Intro video: plays once per visit, then fades out to reveal the homepage
-    (function () {
-      const intro = document.getElementById('intro');
-      if (!intro || !intro.isConnected) return;
-      const video = document.getElementById('intro-video');
-      const sound = document.getElementById('intro-sound');
-      const others = [...document.body.children].filter((el) => el !== intro && el.tagName !== 'SCRIPT');
-      others.forEach((el) => { el.inert = true; });
-      let closed = false;
-
-      function close() {
-        if (closed) return;
-        closed = true;
-        try { sessionStorage.setItem('dd-intro-seen', '1'); } catch (e) {}
-        others.forEach((el) => { el.inert = false; });
-        document.removeEventListener('keydown', onKey);
-        intro.classList.add('intro-out');
-        document.documentElement.classList.remove('intro-on');
-        setTimeout(() => {
-          video.pause();
-          video.removeAttribute('src');
-          video.load(); // stops any further download
-          intro.remove();
-        }, 450);
+    const filterGroup = document.querySelector('.series-filters');
+    const featuredItems = [...document.querySelectorAll('#featured .prod-grid > li')];
+    filterGroup.addEventListener('click', (event) => {
+      const selected = event.target.closest('[data-series-filter]');
+      if (!selected) return;
+      const series = selected.dataset.seriesFilter;
+      for (const button of filterGroup.querySelectorAll('button')) {
+        button.setAttribute('aria-pressed', String(button === selected));
       }
-      function onKey(e) { if (e.key === 'Escape') close(); }
-
-      video.addEventListener('ended', close);
-      video.addEventListener('error', close);
-      document.getElementById('intro-skip').addEventListener('click', close);
-      document.addEventListener('keydown', onKey);
-      sound.addEventListener('click', () => {
-        video.muted = !video.muted;
-        sound.setAttribute('aria-pressed', String(!video.muted));
-        sound.querySelector('span').textContent = video.muted ? 'Sound on' : 'Sound off';
-      });
-
-      // Muted autoplay can still be refused (for example iOS Low Power Mode). Don't leave people stuck.
-      const p = video.play();
-      if (p) p.catch(close);
-      // If the video hasn't started after 6 seconds (slow connection), go straight to the homepage.
-      setTimeout(() => { if (video.currentTime === 0) close(); }, 6000);
-      document.getElementById('intro-skip').focus({ preventScroll: true });
-    })();
+      let count = 0;
+      for (const item of featuredItems) {
+        const itemSeries = item.querySelector('.prod-line').textContent.trim().split(/\s+/, 1)[0];
+        item.hidden = series !== 'all' && itemSeries !== series;
+        if (!item.hidden) count++;
+      }
+      document.getElementById('featured-status').textContent = `${count} featured systems shown.`;
+    });
+    filterGroup.hidden = false;
 
     // Mailing list signup, saved by api/submit.js
     document.getElementById('anniv-signup').addEventListener('submit', async (e) => {
