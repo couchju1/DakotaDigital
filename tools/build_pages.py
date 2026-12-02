@@ -737,7 +737,7 @@ def careers():
     def band(cls, inner):
         return f'    <div class="career-band {cls}">\n{inner}\n    </div>'
     body = '\n'.join([
-        band('band-blue-deep', f'''      <div class="wrap page-hero page-hero-media hero-media-rev">
+        band('band-blue-deep', f'''      <div class="wrap page-hero page-hero-media hero-media-rev hero-media-fill">
         <img src="img/tour/building-exterior.webp" alt="Exterior of the Dakota Digital headquarters in Sioux Falls at dusk" width="1000" height="379">
         <div>
           <p class="eyebrow">Careers</p>
@@ -761,7 +761,7 @@ def careers():
         <p class="section-intro">Dakota Digital started in founder Ross Ortman's house in 1986 and has grown into a 165-person operation and the industry's leading manufacturer of aftermarket digital gauges for hot rods, muscle cars, street rods and trucks, plus a full line for Harley-Davidson motorcycles. Most of manufacturing is handled in-house, from circuit boards to CNC-machined bezels, at its Sioux Falls headquarters. <a href="https://siouxfallsdevelopment.com/from-founders-home-to-big-expansion-business-focused-on-supporting-auto-hobbyists-sees-surge-in-sales/" target="_blank" rel="noopener">Source</a>.</p>
         <div class="cta-row"><a class="btn btn-ghost" href="about.html">About Dakota Digital</a></div>
       </div>
-      <img src="img/cmp/vfd3.webp" alt="VFD3 digital gauge cluster display" loading="lazy">
+      <img src="img/gauge-lineup.webp" alt="Four digital gauge cluster color themes" loading="lazy">
     </div>''',
         band('band-light', '''    <section class="wrap page-section" aria-labelledby="why-work-at-dakota-digital">
       <div class="why-work-grid">
@@ -778,16 +778,16 @@ def careers():
       </div>
     </section>'''),
         section('Roles on the floor', '''      <p class="section-intro">Current openings are centered on our Sioux Falls production floor, spanning electronics, machining and assembly.</p>
-      <ul class="hero-facts">
-        <li>Electronics assembly</li>
-        <li>CNC machining and setup</li>
-        <li>System assembly</li>
-        <li>Wire and cable testing</li>
-        <li>Equipment maintenance</li>
-        <li>Packaging</li>
-      </ul>
-      <p class="fine"><a href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">See the exact current openings at HireClick</a>, or <a href="https://www.facebook.com/reel/3572431182925338" target="_blank" rel="noopener">see our Packaging team in action</a> on Facebook.</p>'''),
-        band('band-panel', '''    <div class="wrap page-section page-hero-media">
+      <div class="photo-grid role-grid photo-grid-3">
+        <figure><img src="img/tour/fac_12383.webp" alt="Surface-mount electronics assembly line" loading="lazy"><figcaption>Electronics assembly</figcaption></figure>
+        <figure><img src="img/tour/art_12.webp" alt="CNC machining center" loading="lazy"><figcaption>CNC machining and setup</figcaption></figure>
+        <figure><img src="img/tour/art_9.webp" alt="Wide view of the production floor" loading="lazy"><figcaption>System assembly</figcaption></figure>
+        <figure><img src="img/tour/fac_12386.webp" alt="Hands assembling small electronic parts" loading="lazy"><figcaption>Wire and cable testing</figcaption></figure>
+        <figure><img src="img/tour/art_61.webp" alt="Large CNC router cutting plastic" loading="lazy"><figcaption>Equipment maintenance</figcaption></figure>
+        <figure class="role-card-noimg"><span>Packaging</span><figcaption><a href="https://www.facebook.com/reel/3572431182925338" target="_blank" rel="noopener">See it on Facebook</a></figcaption></figure>
+      </div>
+      <p class="fine"><a href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">See the exact current openings at HireClick</a>.</p>'''),
+        band('band-panel', '''    <div class="wrap page-section page-hero-media page-hero-media-compact">
       <div>
         <h2>Total compensation package</h2>
         <p class="section-intro">A solid total package, not just a paycheck.</p>
@@ -799,10 +799,10 @@ def careers():
           <li><strong>401(k)</strong><span>A retirement savings plan.</span></li>
         </ul>
       </div>
-      <img src="img/tour/fac_12386.webp" alt="Hands assembling small electronic parts" loading="lazy">
+      <img src="img/cmp/vfd3.webp" alt="VFD3 digital gauge cluster display" loading="lazy">
     </div>'''),
         band('band-blue-light', section('Where we work', '''      <p class="section-intro">Headquartered in Sioux Falls, South Dakota, across dual 40,000 square foot facilities, covering engineering, electronics manufacturing, CNC machining and an R&amp;D lab with a four-post lift, in-ground dyno and climate chamber, all under one roof.</p>
-      <figure class="photo-grid-building"><img src="img/tour/building-exterior.webp" alt="Exterior of the Dakota Digital headquarters in Sioux Falls at dusk" loading="lazy"><figcaption>Dual 40,000 square foot facilities in Sioux Falls.</figcaption></figure>
+      <figure class="photo-grid-office"><img src="img/tour/art_4.webp" alt="Inside the Dakota Digital office" loading="lazy"><figcaption>Offices inside the Sioux Falls headquarters.</figcaption></figure>
       <address class="fine">Dakota Digital, Inc.<br>4510 W. 61st St. N.<br>Sioux Falls, SD 57107<br><a href="https://www.google.com/maps/search/?api=1&query=4510+W.+61st+St.+N.,+Sioux+Falls,+SD+57107" target="_blank" rel="noopener">Get directions</a></address>''')),
         section('Inside the facility', '''      <div class="photo-grid photo-grid-3">
         <figure><img src="img/factory.webp" alt="Production floor from above" loading="lazy"></figure>
