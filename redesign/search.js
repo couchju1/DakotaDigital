@@ -23,7 +23,7 @@
   pop.className = 'search-pop';
   pop.hidden = true;
   pop.innerHTML = '<ul role="listbox" id="search-list" aria-label="Search suggestions"></ul>' +
-    '<p class="search-keys" aria-hidden="true"><kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>Enter</kbd> to open · <kbd>Esc</kbd> to close</p>';
+    '<p class="search-keys" aria-hidden="true"><kbd>↑</kbd><kbd>↓</kbd> to move, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close</p>';
   const list = pop.querySelector('ul');
   const status = document.createElement('p');
   status.className = 'sr-only';

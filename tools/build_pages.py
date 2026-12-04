@@ -299,8 +299,7 @@ def hero(eyebrow, h1, lede, actions='', crumbs=None):
             f'<li><a href="{h}">{l}</a></li>' for h, l in crumbs) + f'<li aria-current="page">{h1 if len(h1) < 40 else eyebrow}</li></ol></nav>\n'
     act = f'\n      <div class="cta-row">{actions}</div>' if actions else ''
     return f'''    <div class="wrap page-hero">
-{crumb}      <p class="eyebrow">{eyebrow}</p>
-      <h1>{h1}</h1>
+{crumb}      <h1>{h1}</h1>
       <p class="lede">{lede}</p>{act}
     </div>'''
 
@@ -343,7 +342,6 @@ def shop_by_vehicle():
     </div>
     <div id="finder" class="wrap finder">
       <section class="finder-pick" aria-labelledby="finder-title">
-        <p class="eyebrow">Shop by vehicle</p>
         <h1 id="finder-title" class="finder-title">Which gauges fit your car?</h1>
         <p class="lede">Pick your car and its years. You'll see every system we build for that dash and how each one looks with the key on.</p>
 
@@ -455,7 +453,6 @@ def motorcycle():
     body = '\n'.join([
         f'''    <div class="wrap page-hero page-hero-media">
       <div>
-        <p class="eyebrow">Motorcycle</p>
         <h1>Gauges built for bikes</h1>
         <p class="lede">Plug-in MLX instruments for Harley-Davidson, plus speedos and gauge systems for custom and metric bikes.</p>
         <div class="cta-row"><a class="btn btn-primary" href="{cat(707)}">Shop Harley dressers and baggers</a><a class="btn btn-ghost" href="#dealers">Find a motorcycle dealer</a></div>
@@ -500,7 +497,6 @@ def universal():
     body = '\n'.join([
         f'''    <div class="wrap page-hero page-hero-media">
       <div>
-        <p class="eyebrow">Universal gauges</p>
         <h1>For dashes we don't make a kit for</h1>
         <p class="lede">Round, oval, elliptical and rectangle panels for custom builds, street rods and swaps, in the same GRFX, HDX, VHX and VFD3 looks as our direct-fit systems.</p>
         <div class="cta-row"><a class="btn btn-primary" href="#all">See universal systems</a><a class="btn btn-ghost" href="{prd(214, 417)}">Ask about a custom build</a></div>
@@ -538,7 +534,6 @@ def efi():
     body = '\n'.join([
         f'''    <div class="wrap page-hero page-hero-media">
       <div>
-        <p class="eyebrow">EFI and add-ons</p>
         <h1>Up to 16 more gauges, no new holes</h1>
         <p class="lede">BIM expansion modules plug into RTX, HDX, VHX and VFD3 systems to add specialty readings, or read straight from your engine computer, without cutting the dash or hanging pods.</p>
         <div class="cta-row"><a class="btn btn-primary" href="#modules">See all modules</a><a class="btn btn-ghost" href="https://www.youtube.com/watch?v=7qyeM7vuJpE">Watch the BIM video</a></div>
@@ -706,7 +701,6 @@ def about():
     body = '\n'.join([
         f'''    <div class="wrap page-hero page-hero-media">
       <div>
-        <p class="eyebrow">About and shop tour</p>
         <h1>Built in Sioux Falls since 1986</h1>
         <p class="lede">Dakota Digital designs and builds aftermarket instrumentation for cars, trucks and motorcycles. Designing and manufacturing innovative products is our passion.</p>
         <div class="cta-row"><a class="btn btn-primary" href="#tour">Take the tour</a><a class="btn btn-ghost" href="careers.html">Work with us</a></div>
@@ -756,9 +750,8 @@ def careers():
         band('band-blue-deep', f'''      <div class="wrap page-hero page-hero-media hero-media-rev hero-media-fill">
         <img src="img/tour/hdx-demo-board.webp" alt="Dakota Digital team member with an HDX direct-fit demo board" width="1000" height="750">
         <div>
-          <p class="eyebrow">Careers</p>
           <h1>Dakota Digital Careers</h1>
-          <p class="lede">Ready to be a part of something bigger? For nearly 40 years, Dakota Digital has pioneered the design and manufacture of high-performance electronic instrumentation systems&mdash;from muscle cars and hot rods to motorcycles and ATVs.</p>
+          <p class="lede">Ready to be a part of something bigger? For nearly 40 years, Dakota Digital has pioneered the design and manufacture of high-performance electronic instrumentation systems, from muscle cars and hot rods to motorcycles and ATVs.</p>
           <div class="cta-row"><a class="btn btn-primary" href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">Explore open positions</a></div>
         </div>
       </div>'''),
@@ -772,7 +765,6 @@ def careers():
       </div>'''),
         '''    <div class="wrap page-section page-hero-media">
       <div>
-        <p class="eyebrow">Unmatched cutting-edge gauges</p>
         <h2>Our core focus</h2>
         <p class="section-intro">Dakota Digital started in founder Ross Ortman's house in 1986 and has grown into a 165-person operation and the industry's leading manufacturer of aftermarket digital gauges for hot rods, muscle cars, street rods and trucks, plus a full line for Harley-Davidson motorcycles. Most of manufacturing is handled in-house, from circuit boards to CNC-machined bezels, at its Sioux Falls headquarters. <a href="https://siouxfallsdevelopment.com/from-founders-home-to-big-expansion-business-focused-on-supporting-auto-hobbyists-sees-surge-in-sales/" target="_blank" rel="noopener">Source</a>.</p>
         <div class="cta-row"><a class="btn btn-primary" href="about.html">About Dakota Digital</a></div>
@@ -786,7 +778,7 @@ def careers():
           <div class="cta-row"><a class="btn btn-primary" href="https://dakotadigital.hireclick.com/jobboard/jobboard.aspx">View open positions</a></div>
         </div>
         <ol class="why-work-list">
-          <li><h3>1. Be part of a craftsmanship-driven legacy</h3><p>At Dakota Digital, you're not just building parts&mdash;you're contributing to products that power award-winning hot rods, motorcycles and performance machines around the world. Employees take pride in seeing their work featured in top builds and car shows.</p></li>
+          <li><h3>1. Be part of a craftsmanship-driven legacy</h3><p>At Dakota Digital, you're not just building parts. You're contributing to products that power award-winning hot rods, motorcycles and performance machines around the world. Employees take pride in seeing their work featured in top builds and car shows.</p></li>
           <li><h3>2. Work where innovation happens in-house</h3><p>From circuit design to CNC machining, most of manufacturing is done under one roof in Sioux Falls. That means real collaboration across departments, faster feedback, and the satisfaction of seeing your ideas come to life.</p></li>
           <li><h3>3. Enjoy a family-oriented, team-first culture</h3><p>Despite shipping products nationwide, Dakota Digital has kept a close-knit shop feel. Leadership is approachable, and the team values honesty, quality and mutual respect.</p></li>
           <li><h3>4. Build a career with stability and growth</h3><p>With nearly 40 years of steady growth, Dakota Digital offers long-term job security. Whether you're on the production floor or in engineering, there are opportunities to advance, cross-train and develop new skills.</p></li>
