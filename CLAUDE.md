@@ -51,6 +51,7 @@ A working mock-up of dakotadigital.com (Dakota Digital makes gauge clusters for 
 - **Dash Builder removed (2026-12-02).** The 3D "See it in your dash" feature wasn't working well enough to keep live, so its pages, scripts, Camaro model and Three.js were deleted. The old code is in git history before commit `62a286ca`.
 - **Forms write to Neon through an insert-only role**, so a leaked connection string can't read or delete entries.
 - **noindex until launch**, so the prototype never competes with the live site in search.
+- **Hallmark polish (2026-12-04).** Justin ran the Hallmark skill (`~/.agents/skills/hallmark`) to strip what reads as AI-generated. Gone: eyebrow labels above headings (facts they carried moved into the sentence under the heading, and the RTX product page's h1 is now the product name), small uppercase or letter-spaced labels, tags and table heads, arrows glued to button text, and middle-dot strings in captions. The brand's uppercase Barlow Condensed display stays on headings and controls, tracked 0.04em or less. Also: field borders use `--field-edge` (3:1), the hero carousel has a pause button, the skip link no longer sits 999px off-screen, and `html, body` clip horizontal overflow. Don't bring these back. Magazine quotes and crawled catalog text were left word for word.
 
 ## Known issues and limits
 - Dealers on `dealers.html` are placeholder data from the design (12 shops, ZIP 57107 only). Other ZIPs link to the live locator.
@@ -83,6 +84,7 @@ Done (all on `main` and live on the preview):
 - Fixes on 2026-12-02: one `h1` on the homepage, equal-width Featured Systems cards on phones and tablets, side gutter on the category pills and "As seen in" strip, section headings clear the sticky header on jump links, unused intro video deleted.
 - Dark buttons use the gauge line card color: `--slate` and `--slate-line` in `styles.css`.
 - indexable switch, set to false.
+- Hallmark polish (2026-12-04, branch `hallmark-polish`): see Key decisions.
 
 Next:
 - Human review of the flagged facts in `data/descriptions/REVIEW.md` and `REVIEW-FIXES.md`.
